@@ -390,6 +390,33 @@
         }
       }
     },
+    "taynangt/vice-tay": {
+      "builds": {
+        "git:fe7c6e52198f2070805ffafc4e55a7163291bad0": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4060 Ti / 3070 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "trustno1-coder/victory-nvidia": {
       "builds": {
         "git:41adb55167fa778fcaa5dc36fa18a1fa8dacd657": {
