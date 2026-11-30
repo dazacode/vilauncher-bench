@@ -1593,25 +1593,6 @@
                 "run": null,
                 "os": "windows"
               },
-              "gpu": "RTX 4060 Ti / 3070 tier",
-              "n": 1,
-              "pcs": 1,
-              "level": "none",
-              "fps": null,
-              "hours": null,
-              "crashes_per_hour": null,
-              "mem": null,
-              "tel": null,
-              "kp": null
-            },
-            {
-              "cfg": {
-                "rt": false,
-                "up": null,
-                "fg": false,
-                "run": null,
-                "os": "windows"
-              },
               "gpu": "RTX 4070 / 3080 tier",
               "n": 3,
               "pcs": 3,
@@ -1725,6 +1706,48 @@
               "mem": null,
               "tel": null,
               "kp": null
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 5060 class",
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
+              "fps": {
+                "med": 5.1,
+                "iqr": [
+                  4.7,
+                  5.4
+                ],
+                "p1": 0.3,
+                "n": 2
+              },
+              "hours": 0.2,
+              "crashes_per_hour": 8.99,
+              "mem": {
+                "ram_med": 16.4,
+                "ram_p90": 21.4,
+                "vram_med": 6.8,
+                "vram_p90": 6.8,
+                "vram_limit_share": 0
+              },
+              "tel": {
+                "ttff_med": 6.3,
+                "pcache_hit_med": 0.42,
+                "prefused_share": 0,
+                "devrm_per_hour": 4.49,
+                "dips_per_hour_med": 51.91
+              },
+              "kp": {
+                "log-commit-memory": 1,
+                "log-device-removed": 0.5
+              }
             }
           ]
         }
