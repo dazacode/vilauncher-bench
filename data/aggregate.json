@@ -2260,8 +2260,8 @@
                 "os": "windows"
               },
               "gpu": "RTX 5080 class",
-              "n": 2,
-              "pcs": 1,
+              "n": 3,
+              "pcs": 2,
               "level": "early",
               "fps": {
                 "med": 29.6,
@@ -2273,24 +2273,25 @@
                 "n": 2
               },
               "hours": 0.4,
-              "crashes_per_hour": 2.6,
+              "crashes_per_hour": 4.67,
               "mem": {
-                "ram_med": 21.7,
-                "ram_p90": 22.5,
-                "vram_med": 12,
-                "vram_p90": 12.6,
+                "ram_med": 20.6,
+                "ram_p90": 22.3,
+                "vram_med": 11.1,
+                "vram_p90": 12.5,
                 "vram_limit_share": 0
               },
               "tel": {
-                "ttff_med": 3,
+                "ttff_med": 4.1,
                 "pcache_hit_med": 0.16,
                 "prefused_share": 0,
-                "devrm_per_hour": 2.6,
+                "devrm_per_hour": 2.34,
                 "dips_per_hour_med": 113.87
               },
               "kp": {
-                "log-commit-memory": 1,
-                "log-device-removed": 0.5
+                "log-commit-memory": 0.67,
+                "log-device-removed": 0.33,
+                "log-unhandled-exception": 0.33
               }
             }
           ]
