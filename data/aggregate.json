@@ -2141,6 +2141,25 @@
                 "run": null,
                 "os": "windows"
               },
+              "gpu": "GTX 1650 / RX 6400 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
               "gpu": "GTX 1660 Super / RTX 3050 tier",
               "n": 1,
               "pcs": 1,
@@ -2184,29 +2203,29 @@
               "pcs": 2,
               "level": "early",
               "fps": {
-                "med": 12.1,
+                "med": 14.5,
                 "iqr": [
-                  10,
-                  14.2
+                  13.5,
+                  15.4
                 ],
-                "p1": 4.6,
+                "p1": 3.9,
                 "n": 2
               },
-              "hours": 0.1,
-              "crashes_per_hour": 14.37,
+              "hours": 0.2,
+              "crashes_per_hour": 8.37,
               "mem": {
-                "ram_med": 10.5,
-                "ram_p90": 11.8,
-                "vram_med": 6.7,
-                "vram_p90": 6.9,
+                "ram_med": 10.4,
+                "ram_p90": 11.5,
+                "vram_med": 6.8,
+                "vram_p90": 7,
                 "vram_limit_share": 0
               },
               "tel": {
-                "ttff_med": 8.6,
-                "pcache_hit_med": 0.87,
+                "ttff_med": 8.9,
+                "pcache_hit_med": 0.98,
                 "prefused_share": 0,
                 "devrm_per_hour": 0,
-                "dips_per_hour_med": 19.89
+                "dips_per_hour_med": 23.5
               },
               "kp": {
                 "log-commit-memory": 1
