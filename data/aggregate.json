@@ -1302,11 +1302,11 @@
                 "p1": 0,
                 "n": 1
               },
-              "hours": 0.1,
-              "crashes_per_hour": 10.5,
+              "hours": 0.2,
+              "crashes_per_hour": 6.58,
               "mem": {
-                "ram_med": 13.4,
-                "ram_p90": 18.7,
+                "ram_med": 15.1,
+                "ram_p90": 19,
                 "vram_med": 3.7,
                 "vram_p90": 6.6,
                 "vram_limit_share": 0
