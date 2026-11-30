@@ -435,15 +435,37 @@
                 "os": "windows"
               },
               "gpu": "RTX 4060 Ti / 3070 tier",
-              "n": 1,
-              "pcs": 1,
-              "level": "none",
-              "fps": null,
-              "hours": null,
-              "crashes_per_hour": null,
-              "mem": null,
-              "tel": null,
-              "kp": null
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
+              "fps": {
+                "med": 1.1,
+                "iqr": [
+                  0.7,
+                  1.6
+                ],
+                "p1": 0.1,
+                "n": 2
+              },
+              "hours": 0.2,
+              "crashes_per_hour": 0,
+              "mem": {
+                "ram_med": 10.4,
+                "ram_p90": 15.2,
+                "vram_med": 3.4,
+                "vram_p90": 5.1,
+                "vram_limit_share": 0
+              },
+              "tel": {
+                "ttff_med": 6.3,
+                "pcache_hit_med": 0,
+                "prefused_share": 1,
+                "devrm_per_hour": 0,
+                "dips_per_hour_med": 51.22
+              },
+              "kp": {
+                "log-commit-memory": 1
+              }
             },
             {
               "cfg": {
