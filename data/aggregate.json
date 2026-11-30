@@ -2479,7 +2479,7 @@
                 "n": 2
               },
               "hours": 0.4,
-              "crashes_per_hour": 4.67,
+              "crashes_per_hour": 5.17,
               "mem": {
                 "ram_med": 20.6,
                 "ram_p90": 22.3,
@@ -2488,10 +2488,10 @@
                 "vram_limit_share": 0
               },
               "tel": {
-                "ttff_med": 4.1,
+                "ttff_med": 4,
                 "pcache_hit_med": 0.16,
                 "prefused_share": 0,
-                "devrm_per_hour": 2.34,
+                "devrm_per_hour": 2.59,
                 "dips_per_hour_med": 113.87
               },
               "kp": {
