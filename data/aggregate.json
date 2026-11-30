@@ -700,17 +700,17 @@
                 "med": 24.4,
                 "iqr": [
                   23.2,
-                  42.2
+                  27.5
                 ],
                 "p1": 5,
                 "n": 3
               },
-              "hours": 3,
+              "hours": 2.4,
               "crashes_per_hour": 0,
               "mem": {
-                "ram_med": 21.4,
-                "ram_p90": 26.4,
-                "vram_med": 12.8,
+                "ram_med": 22.4,
+                "ram_p90": 26.6,
+                "vram_med": 12.6,
                 "vram_p90": 12.8,
                 "vram_limit_share": 0
               },
@@ -719,7 +719,7 @@
                 "pcache_hit_med": 0.47,
                 "prefused_share": 0,
                 "devrm_per_hour": 0,
-                "dips_per_hour_med": 38.57
+                "dips_per_hour_med": 33.26
               },
               "kp": {
                 "log-out-of-memory": 1
