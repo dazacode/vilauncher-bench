@@ -2092,25 +2092,6 @@
                 "run": null,
                 "os": "windows"
               },
-              "gpu": "RTX 4060 Ti / 3070 tier",
-              "n": 1,
-              "pcs": 1,
-              "level": "none",
-              "fps": null,
-              "hours": null,
-              "crashes_per_hour": null,
-              "mem": null,
-              "tel": null,
-              "kp": null
-            },
-            {
-              "cfg": {
-                "rt": false,
-                "up": null,
-                "fg": false,
-                "run": null,
-                "os": "windows"
-              },
               "gpu": "RTX 4070 class",
               "n": 2,
               "pcs": 2,
@@ -2222,6 +2203,48 @@
                 "prefused_share": 0,
                 "devrm_per_hour": 2.79,
                 "dips_per_hour_med": 73.62
+              },
+              "kp": {
+                "log-commit-memory": 1,
+                "log-device-removed": 0.5
+              }
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 5060 class",
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
+              "fps": {
+                "med": 7.6,
+                "iqr": [
+                  7.2,
+                  7.9
+                ],
+                "p1": 0.8,
+                "n": 2
+              },
+              "hours": 0.3,
+              "crashes_per_hour": 3.04,
+              "mem": {
+                "ram_med": 16.4,
+                "ram_p90": 21.3,
+                "vram_med": 6.5,
+                "vram_p90": 6.7,
+                "vram_limit_share": 0
+              },
+              "tel": {
+                "ttff_med": 5.7,
+                "pcache_hit_med": 0.85,
+                "prefused_share": 0,
+                "devrm_per_hour": 3.04,
+                "dips_per_hour_med": 36.66
               },
               "kp": {
                 "log-commit-memory": 1,
