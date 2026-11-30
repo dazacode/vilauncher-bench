@@ -684,6 +684,33 @@
         }
       }
     },
+    "leandroazc/azc-low-end": {
+      "builds": {
+        "git:49069dfc024f8cb0eabc68928d2fdd7664fe140c": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4080 / 5070 Ti tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "slaktarn700/slaktarnvi": {
       "builds": {
         "git:6e98dda02179249d3cb0079fb043c5ccf56d9e2b": {
