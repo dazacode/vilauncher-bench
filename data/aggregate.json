@@ -584,15 +584,38 @@
                 "os": "windows"
               },
               "gpu": "RTX 4080 / 5070 Ti tier",
-              "n": 1,
-              "pcs": 1,
-              "level": "none",
-              "fps": null,
-              "hours": null,
-              "crashes_per_hour": null,
-              "mem": null,
-              "tel": null,
-              "kp": null
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
+              "fps": {
+                "med": 452.4,
+                "iqr": [
+                  226.3,
+                  678.5
+                ],
+                "p1": 405.8,
+                "n": 2
+              },
+              "hours": 0.2,
+              "crashes_per_hour": 5.97,
+              "mem": {
+                "ram_med": 5.7,
+                "ram_p90": 8,
+                "vram_med": 3.7,
+                "vram_p90": 5.9,
+                "vram_limit_share": 0
+              },
+              "tel": {
+                "ttff_med": 4.8,
+                "pcache_hit_med": 0.07,
+                "prefused_share": 0.5,
+                "devrm_per_hour": 0,
+                "dips_per_hour_med": 0
+              },
+              "kp": {
+                "log-commit-memory": 1,
+                "log-unhandled-exception": 0.5
+              }
             },
             {
               "cfg": {
