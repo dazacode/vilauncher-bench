@@ -144,6 +144,33 @@
     "RX 9070 XT": "RTX 4080 / 5070 Ti tier"
   },
   "projects": {
+    "h:594822c3ec96eeb1": {
+      "builds": {
+        "git:d75ed49b328fe837ab03c253c1487a3784a16ce1": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4070 / 3080 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "trustno1-coder/victory-nvidia": {
       "builds": {
         "git:41adb55167fa778fcaa5dc36fa18a1fa8dacd657": {
