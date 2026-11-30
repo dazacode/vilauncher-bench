@@ -267,6 +267,33 @@
         }
       }
     },
+    "h:6becf7e2c98d48fc": {
+      "builds": {
+        "git:1324b1163aee41fbeafd0ca63218b42ff5307701": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RX 580 2048SP class",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "h:6c4effa23db8e25e": {
       "builds": {
         "git:c71899d9e862e1f3b1383f78b7f5cc42a2c2a9cf": {
