@@ -865,16 +865,38 @@
                 "run": null,
                 "os": "windows"
               },
-              "gpu": "RTX 4090 / 5090 tier",
-              "n": 1,
-              "pcs": 1,
-              "level": "none",
-              "fps": null,
-              "hours": null,
-              "crashes_per_hour": null,
-              "mem": null,
-              "tel": null,
-              "kp": null
+              "gpu": "RTX 4090 class",
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
+              "fps": {
+                "med": 282.2,
+                "iqr": [
+                  149.7,
+                  414.7
+                ],
+                "p1": 2.8,
+                "n": 2
+              },
+              "hours": 5,
+              "crashes_per_hour": 0,
+              "mem": {
+                "ram_med": 36.6,
+                "ram_p90": 40.8,
+                "vram_med": 15.7,
+                "vram_p90": 17.4,
+                "vram_limit_share": 0
+              },
+              "tel": {
+                "ttff_med": 8.5,
+                "pcache_hit_med": 0.42,
+                "prefused_share": 0,
+                "devrm_per_hour": 0,
+                "dips_per_hour_med": 165.69
+              },
+              "kp": {
+                "log-commit-memory": 1
+              }
             },
             {
               "cfg": {
@@ -940,6 +962,25 @@
         },
         "git:c71899d9e862e1f3b1383f78b7f5cc42a2c2a9cf": {
           "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4070 / 3080 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            },
             {
               "cfg": {
                 "rt": false,
