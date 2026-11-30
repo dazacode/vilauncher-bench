@@ -144,6 +144,33 @@
     "RX 9070 XT": "RTX 4080 / 5070 Ti tier"
   },
   "projects": {
+    "h:0d8db4defab38da0": {
+      "builds": {
+        "zip:ac73b13daee647824192697c777589b73e2d2ac1e1d2e251feb8fd01ab30ada0": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "linux"
+              },
+              "gpu": "RTX 4060 / 2080 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "h:461cc27fe81004cc": {
       "builds": {
         "git:2cf103c10a7ec983f980a07faacfeb90f34eca26": {
