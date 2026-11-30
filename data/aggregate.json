@@ -2400,38 +2400,15 @@
                 "os": "windows"
               },
               "gpu": "RTX 4080 / 5070 Ti tier",
-              "n": 2,
-              "pcs": 2,
-              "level": "early",
-              "fps": {
-                "med": 54.1,
-                "iqr": [
-                  51.2,
-                  57.1
-                ],
-                "p1": 20.8,
-                "n": 2
-              },
-              "hours": 0.4,
-              "crashes_per_hour": 2.38,
-              "mem": {
-                "ram_med": 18,
-                "ram_p90": 18.8,
-                "vram_med": 12.1,
-                "vram_p90": 12.6,
-                "vram_limit_share": 0
-              },
-              "tel": {
-                "ttff_med": 5.9,
-                "pcache_hit_med": 0.54,
-                "prefused_share": 0,
-                "devrm_per_hour": 0,
-                "dips_per_hour_med": 84.84
-              },
-              "kp": {
-                "log-commit-memory": 1,
-                "log-unhandled-exception": 0.5
-              }
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
             },
             {
               "cfg": {
@@ -2515,6 +2492,48 @@
               "kp": {
                 "log-commit-memory": 1,
                 "log-device-removed": 0.5
+              }
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 5070 Ti class",
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
+              "fps": {
+                "med": 34.6,
+                "iqr": [
+                  27.8,
+                  41.4
+                ],
+                "p1": 21.3,
+                "n": 2
+              },
+              "hours": 0.3,
+              "crashes_per_hour": 3.18,
+              "mem": {
+                "ram_med": 19.6,
+                "ram_p90": 21.7,
+                "vram_med": 12.4,
+                "vram_p90": 13,
+                "vram_limit_share": 0
+              },
+              "tel": {
+                "ttff_med": 3.2,
+                "pcache_hit_med": 0.54,
+                "prefused_share": 0,
+                "devrm_per_hour": 0,
+                "dips_per_hour_med": 0
+              },
+              "kp": {
+                "log-commit-memory": 1,
+                "log-unhandled-exception": 0.5
               }
             },
             {
