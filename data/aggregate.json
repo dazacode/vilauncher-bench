@@ -171,6 +171,33 @@
         }
       }
     },
+    "kyles98/victory-neo": {
+      "builds": {
+        "git:298bdf7b78c76d191d41681d4d2a0bc54bd14c61": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4070 Super / 3090 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "trustno1-coder/victory-nvidia": {
       "builds": {
         "git:41adb55167fa778fcaa5dc36fa18a1fa8dacd657": {
