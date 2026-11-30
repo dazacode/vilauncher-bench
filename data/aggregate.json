@@ -2111,37 +2111,37 @@
                 "os": "windows"
               },
               "gpu": "RTX 4080 / 5070 Ti tier",
-              "n": 2,
-              "pcs": 2,
+              "n": 3,
+              "pcs": 3,
               "level": "early",
               "fps": {
-                "med": 54.1,
+                "med": 48.2,
                 "iqr": [
-                  51.2,
-                  57.1
+                  36.4,
+                  54.1
                 ],
-                "p1": 20.8,
-                "n": 2
+                "p1": 17.3,
+                "n": 3
               },
-              "hours": 0.4,
-              "crashes_per_hour": 2.38,
+              "hours": 0.6,
+              "crashes_per_hour": 1.57,
               "mem": {
-                "ram_med": 18,
-                "ram_p90": 18.8,
-                "vram_med": 12.1,
-                "vram_p90": 12.6,
+                "ram_med": 19,
+                "ram_p90": 22,
+                "vram_med": 11.5,
+                "vram_p90": 12.5,
                 "vram_limit_share": 0
               },
               "tel": {
-                "ttff_med": 5.9,
-                "pcache_hit_med": 0.54,
+                "ttff_med": 4.2,
+                "pcache_hit_med": 0.24,
                 "prefused_share": 0,
                 "devrm_per_hour": 0,
-                "dips_per_hour_med": 84.84
+                "dips_per_hour_med": 97.05
               },
               "kp": {
                 "log-commit-memory": 1,
-                "log-unhandled-exception": 0.5
+                "log-unhandled-exception": 0.33
               }
             },
             {
