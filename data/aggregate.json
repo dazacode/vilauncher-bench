@@ -2153,37 +2153,37 @@
                 "os": "windows"
               },
               "gpu": "RTX 4080 / 5070 Ti tier",
-              "n": 3,
-              "pcs": 3,
+              "n": 2,
+              "pcs": 2,
               "level": "early",
               "fps": {
-                "med": 48.2,
+                "med": 54.1,
                 "iqr": [
-                  36.4,
-                  54.1
+                  51.2,
+                  57.1
                 ],
-                "p1": 17.3,
-                "n": 3
+                "p1": 20.8,
+                "n": 2
               },
-              "hours": 0.6,
-              "crashes_per_hour": 1.57,
+              "hours": 0.4,
+              "crashes_per_hour": 2.38,
               "mem": {
-                "ram_med": 19,
-                "ram_p90": 22,
-                "vram_med": 11.5,
-                "vram_p90": 12.5,
+                "ram_med": 18,
+                "ram_p90": 18.8,
+                "vram_med": 12.1,
+                "vram_p90": 12.6,
                 "vram_limit_share": 0
               },
               "tel": {
-                "ttff_med": 4.2,
-                "pcache_hit_med": 0.24,
+                "ttff_med": 5.9,
+                "pcache_hit_med": 0.54,
                 "prefused_share": 0,
                 "devrm_per_hour": 0,
-                "dips_per_hour_med": 97.05
+                "dips_per_hour_med": 84.84
               },
               "kp": {
                 "log-commit-memory": 1,
-                "log-unhandled-exception": 0.33
+                "log-unhandled-exception": 0.5
               }
             },
             {
@@ -2222,6 +2222,48 @@
                 "prefused_share": 0,
                 "devrm_per_hour": 2.79,
                 "dips_per_hour_med": 73.62
+              },
+              "kp": {
+                "log-commit-memory": 1,
+                "log-device-removed": 0.5
+              }
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 5080 class",
+              "n": 2,
+              "pcs": 1,
+              "level": "early",
+              "fps": {
+                "med": 29.6,
+                "iqr": [
+                  27,
+                  32.1
+                ],
+                "p1": 0.6,
+                "n": 2
+              },
+              "hours": 0.4,
+              "crashes_per_hour": 2.6,
+              "mem": {
+                "ram_med": 21.7,
+                "ram_p90": 22.5,
+                "vram_med": 12,
+                "vram_p90": 12.6,
+                "vram_limit_share": 0
+              },
+              "tel": {
+                "ttff_med": 3,
+                "pcache_hit_med": 0.16,
+                "prefused_share": 0,
+                "devrm_per_hour": 2.6,
+                "dips_per_hour_med": 113.87
               },
               "kp": {
                 "log-commit-memory": 1,
