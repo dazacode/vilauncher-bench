@@ -543,6 +543,25 @@
                 "run": null,
                 "os": "windows"
               },
+              "gpu": "GTX 1060 class",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
               "gpu": "RTX 4070 Super / 3090 tier",
               "n": 2,
               "pcs": 2,
