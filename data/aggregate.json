@@ -298,6 +298,33 @@
         }
       }
     },
+    "h:fff31779ff3cc48b": {
+      "builds": {
+        "zip:e943e5e3ad6736a21994301139a0599144e4fff7da8ec475a203f0cbd75bf4df": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 2060 / 3060 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "kyles98/victory-neo": {
       "builds": {
         "git:298bdf7b78c76d191d41681d4d2a0bc54bd14c61": {
