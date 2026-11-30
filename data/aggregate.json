@@ -495,7 +495,7 @@
                 "n": 2
               },
               "hours": 0.3,
-              "crashes_per_hour": 3.27,
+              "crashes_per_hour": 3.33,
               "mem": {
                 "ram_med": 13.1,
                 "ram_p90": 16.5,
@@ -504,8 +504,8 @@
                 "vram_limit_share": 0.5
               },
               "tel": {
-                "ttff_med": 9,
-                "pcache_hit_med": 0.01,
+                "ttff_med": 8.6,
+                "pcache_hit_med": 0.22,
                 "prefused_share": 1,
                 "devrm_per_hour": 0,
                 "dips_per_hour_med": 19.22
