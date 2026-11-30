@@ -2218,37 +2218,38 @@
                 "os": "windows"
               },
               "gpu": "RTX 4060 Laptop class",
-              "n": 2,
-              "pcs": 2,
+              "n": 4,
+              "pcs": 4,
               "level": "early",
               "fps": {
-                "med": 366,
+                "med": 97.3,
                 "iqr": [
-                  272.7,
-                  459.2
+                  12.1,
+                  272.7
                 ],
-                "p1": 1.2,
-                "n": 2
+                "p1": 0.3,
+                "n": 4
               },
-              "hours": 0.2,
-              "crashes_per_hour": 10.23,
+              "hours": 0.4,
+              "crashes_per_hour": 8.96,
               "mem": {
-                "ram_med": 8.6,
+                "ram_med": 8.5,
                 "ram_p90": 9.4,
-                "vram_med": 6.6,
-                "vram_p90": 7,
+                "vram_med": 6.8,
+                "vram_p90": 7.2,
                 "vram_limit_share": 0
               },
               "tel": {
-                "ttff_med": 4.1,
-                "pcache_hit_med": 0.73,
+                "ttff_med": 3.8,
+                "pcache_hit_med": 0.97,
                 "prefused_share": 0,
-                "devrm_per_hour": 5.11,
-                "dips_per_hour_med": 187.81
+                "devrm_per_hour": 2.24,
+                "dips_per_hour_med": 131.49
               },
               "kp": {
                 "log-commit-memory": 1,
-                "log-device-removed": 0.5
+                "log-device-removed": 0.25,
+                "log-unhandled-exception": 0.25
               }
             },
             {
