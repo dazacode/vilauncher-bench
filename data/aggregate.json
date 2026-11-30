@@ -1340,29 +1340,29 @@
               "pcs": 4,
               "level": "early",
               "fps": {
-                "med": 19.9,
+                "med": 25,
                 "iqr": [
-                  10,
-                  60
+                  14.9,
+                  47.5
                 ],
-                "p1": 7.6,
-                "n": 3
+                "p1": 4.9,
+                "n": 4
               },
               "hours": 2,
-              "crashes_per_hour": 1.52,
+              "crashes_per_hour": 1.97,
               "mem": {
-                "ram_med": 16.6,
-                "ram_p90": 19.6,
-                "vram_med": 5.6,
-                "vram_p90": 11.1,
+                "ram_med": 19.3,
+                "ram_p90": 20.5,
+                "vram_med": 8.4,
+                "vram_p90": 11.7,
                 "vram_limit_share": 0
               },
               "tel": {
-                "ttff_med": 38.8,
-                "pcache_hit_med": 0.88,
-                "prefused_share": 0,
-                "devrm_per_hour": 0.51,
-                "dips_per_hour_med": 9.14
+                "ttff_med": 84.1,
+                "pcache_hit_med": 0.94,
+                "prefused_share": 0.25,
+                "devrm_per_hour": 0.49,
+                "dips_per_hour_med": 13.52
               },
               "kp": {
                 "log-commit-memory": 1,
