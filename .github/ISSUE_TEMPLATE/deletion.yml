@@ -1,0 +1,16 @@
+name: Delete my contributions
+description: Ask for every benchmark contribution from your GitHub account to be removed.
+title: "Delete my contributions"
+labels: [deletion]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A maintainer adds your account's numeric id to `data/exclusions.json` by pull request. That deletes your stored contributions, rebuilds the published numbers without them and refuses later submissions from this account. Your earlier submission issues stay on GitHub; you can delete your own comments, and a maintainer can delete the issues on request.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirm
+      options:
+        - label: Remove every contribution from the account opening this issue.
+          required: true

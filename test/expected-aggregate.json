@@ -1,0 +1,376 @@
+{
+  "v": 1,
+  "generated": "2026-11-29",
+  "threshold": {
+    "early": 2,
+    "accounts": 5,
+    "pcs": 3
+  },
+  "tiers": {
+    "Arc A310": "GTX 1650 / RX 6400 tier",
+    "Arc A370M": "GTX 1650 / RX 6400 tier",
+    "Arc A380": "GTX 1650 / RX 6400 tier",
+    "Arc A580": "RTX 2060 / 3060 tier",
+    "Arc A730M": "RTX 2060 / 3060 tier",
+    "Arc A750": "RTX 2060 / 3060 tier",
+    "Arc A770": "RTX 2060 / 3060 tier",
+    "Arc A770M": "RTX 2060 / 3060 tier",
+    "Arc B570": "RTX 2060 / 3060 tier",
+    "Arc B580": "RTX 4060 / 2080 tier",
+    "GTX 1650": "GTX 1650 / RX 6400 tier",
+    "GTX 1650 Laptop": "GTX 1650 / RX 6400 tier",
+    "GTX 1650 Super": "GTX 1650 / RX 6400 tier",
+    "GTX 1650 Ti Laptop": "GTX 1650 / RX 6400 tier",
+    "GTX 1660": "GTX 1660 Super / RTX 3050 tier",
+    "GTX 1660 Super": "GTX 1660 Super / RTX 3050 tier",
+    "GTX 1660 Ti": "GTX 1660 Super / RTX 3050 tier",
+    "GTX 1660 Ti Laptop": "GTX 1660 Super / RTX 3050 tier",
+    "M1": "Apple M1 / M2 tier",
+    "M1 Max": "Apple M Max tier",
+    "M1 Pro": "Apple M Pro tier",
+    "M1 Ultra": "Apple M Ultra tier",
+    "M2": "Apple M1 / M2 tier",
+    "M2 Max": "Apple M Max tier",
+    "M2 Pro": "Apple M Pro tier",
+    "M2 Ultra": "Apple M Ultra tier",
+    "M3": "Apple M3 / M4 tier",
+    "M3 Max": "Apple M Max tier",
+    "M3 Pro": "Apple M Pro tier",
+    "M3 Ultra": "Apple M Ultra tier",
+    "M4": "Apple M3 / M4 tier",
+    "M4 Max": "Apple M Max tier",
+    "M4 Pro": "Apple M Pro tier",
+    "RTX 2050 Laptop": "GTX 1650 / RX 6400 tier",
+    "RTX 2060": "RTX 2060 / 3060 tier",
+    "RTX 2060 Laptop": "GTX 1660 Super / RTX 3050 tier",
+    "RTX 2060 Super": "RTX 2060 / 3060 tier",
+    "RTX 2070": "RTX 2060 / 3060 tier",
+    "RTX 2070 Laptop": "RTX 2060 / 3060 tier",
+    "RTX 2070 Super": "RTX 4060 / 2080 tier",
+    "RTX 2070 Super Laptop": "RTX 2060 / 3060 tier",
+    "RTX 2080": "RTX 4060 / 2080 tier",
+    "RTX 2080 Laptop": "RTX 2060 / 3060 tier",
+    "RTX 2080 Super": "RTX 4060 / 2080 tier",
+    "RTX 2080 Super Laptop": "RTX 4060 / 2080 tier",
+    "RTX 2080 Ti": "RTX 4060 Ti / 3070 tier",
+    "RTX 3050": "GTX 1660 Super / RTX 3050 tier",
+    "RTX 3050 Laptop": "GTX 1650 / RX 6400 tier",
+    "RTX 3050 Ti Laptop": "GTX 1660 Super / RTX 3050 tier",
+    "RTX 3060": "RTX 2060 / 3060 tier",
+    "RTX 3060 Laptop": "RTX 2060 / 3060 tier",
+    "RTX 3060 Ti": "RTX 4060 Ti / 3070 tier",
+    "RTX 3070": "RTX 4060 Ti / 3070 tier",
+    "RTX 3070 Laptop": "RTX 4060 / 2080 tier",
+    "RTX 3070 Ti": "RTX 4070 / 3080 tier",
+    "RTX 3070 Ti Laptop": "RTX 4060 Ti / 3070 tier",
+    "RTX 3080": "RTX 4070 / 3080 tier",
+    "RTX 3080 Laptop": "RTX 4060 Ti / 3070 tier",
+    "RTX 3080 Ti": "RTX 4070 Super / 3090 tier",
+    "RTX 3080 Ti Laptop": "RTX 4060 Ti / 3070 tier",
+    "RTX 3090": "RTX 4070 Super / 3090 tier",
+    "RTX 3090 Ti": "RTX 4070 Super / 3090 tier",
+    "RTX 4050 Laptop": "RTX 2060 / 3060 tier",
+    "RTX 4060": "RTX 4060 / 2080 tier",
+    "RTX 4060 Laptop": "RTX 4060 / 2080 tier",
+    "RTX 4060 Ti": "RTX 4060 Ti / 3070 tier",
+    "RTX 4070": "RTX 4070 / 3080 tier",
+    "RTX 4070 Laptop": "RTX 4060 Ti / 3070 tier",
+    "RTX 4070 Super": "RTX 4070 Super / 3090 tier",
+    "RTX 4070 Ti": "RTX 4070 Super / 3090 tier",
+    "RTX 4070 Ti Super": "RTX 4080 / 5070 Ti tier",
+    "RTX 4080": "RTX 4080 / 5070 Ti tier",
+    "RTX 4080 Laptop": "RTX 4070 / 3080 tier",
+    "RTX 4080 Super": "RTX 4080 / 5070 Ti tier",
+    "RTX 4090": "RTX 4090 / 5090 tier",
+    "RTX 4090 D": "RTX 4090 / 5090 tier",
+    "RTX 4090 Laptop": "RTX 4070 Super / 3090 tier",
+    "RTX 5050": "RTX 4060 / 2080 tier",
+    "RTX 5050 Laptop": "RTX 2060 / 3060 tier",
+    "RTX 5060": "RTX 4060 Ti / 3070 tier",
+    "RTX 5060 Laptop": "RTX 4060 / 2080 tier",
+    "RTX 5060 Ti": "RTX 4070 / 3080 tier",
+    "RTX 5070": "RTX 4070 Super / 3090 tier",
+    "RTX 5070 Laptop": "RTX 4060 Ti / 3070 tier",
+    "RTX 5070 Ti": "RTX 4080 / 5070 Ti tier",
+    "RTX 5070 Ti Laptop": "RTX 4070 / 3080 tier",
+    "RTX 5080": "RTX 4080 / 5070 Ti tier",
+    "RTX 5080 Laptop": "RTX 4070 Super / 3090 tier",
+    "RTX 5090": "RTX 4090 / 5090 tier",
+    "RTX 5090 D": "RTX 4090 / 5090 tier",
+    "RTX 5090 Laptop": "RTX 4080 / 5070 Ti tier",
+    "RX 5300": "GTX 1650 / RX 6400 tier",
+    "RX 5500": "GTX 1650 / RX 6400 tier",
+    "RX 5500 XT": "GTX 1660 Super / RTX 3050 tier",
+    "RX 5600": "RTX 2060 / 3060 tier",
+    "RX 5600 XT": "RTX 2060 / 3060 tier",
+    "RX 5600M": "GTX 1660 Super / RTX 3050 tier",
+    "RX 5700": "RTX 2060 / 3060 tier",
+    "RX 5700 XT": "RTX 4060 / 2080 tier",
+    "RX 6400": "GTX 1650 / RX 6400 tier",
+    "RX 6500 XT": "GTX 1650 / RX 6400 tier",
+    "RX 6500M": "GTX 1660 Super / RTX 3050 tier",
+    "RX 6550M": "GTX 1660 Super / RTX 3050 tier",
+    "RX 6600": "RTX 2060 / 3060 tier",
+    "RX 6600 XT": "RTX 4060 / 2080 tier",
+    "RX 6600M": "RTX 2060 / 3060 tier",
+    "RX 6650 XT": "RTX 4060 / 2080 tier",
+    "RX 6700": "RTX 4060 Ti / 3070 tier",
+    "RX 6700 XT": "RTX 4060 Ti / 3070 tier",
+    "RX 6700M": "RTX 4060 / 2080 tier",
+    "RX 6750 XT": "RTX 4060 Ti / 3070 tier",
+    "RX 6800": "RTX 4070 / 3080 tier",
+    "RX 6800 XT": "RTX 4070 Super / 3090 tier",
+    "RX 6800M": "RTX 4060 Ti / 3070 tier",
+    "RX 6850M XT": "RTX 4060 Ti / 3070 tier",
+    "RX 6900 XT": "RTX 4070 Super / 3090 tier",
+    "RX 6950 XT": "RTX 4070 Super / 3090 tier",
+    "RX 7600": "RTX 4060 / 2080 tier",
+    "RX 7600 XT": "RTX 4060 / 2080 tier",
+    "RX 7600M": "RTX 2060 / 3060 tier",
+    "RX 7600M XT": "RTX 4060 / 2080 tier",
+    "RX 7600S": "RTX 2060 / 3060 tier",
+    "RX 7650 GRE": "RTX 4060 Ti / 3070 tier",
+    "RX 7700": "RTX 4070 / 3080 tier",
+    "RX 7700 XT": "RTX 4070 / 3080 tier",
+    "RX 7800 XT": "RTX 4070 Super / 3090 tier",
+    "RX 7800M": "RTX 4060 Ti / 3070 tier",
+    "RX 7900 GRE": "RTX 4070 Super / 3090 tier",
+    "RX 7900 XT": "RTX 4080 / 5070 Ti tier",
+    "RX 7900 XTX": "RTX 4080 / 5070 Ti tier",
+    "RX 9060": "RTX 4060 Ti / 3070 tier",
+    "RX 9060 XT": "RTX 4060 Ti / 3070 tier",
+    "RX 9070": "RTX 4070 Super / 3090 tier",
+    "RX 9070 GRE": "RTX 4070 Super / 3090 tier",
+    "RX 9070 XT": "RTX 4080 / 5070 Ti tier"
+  },
+  "projects": {
+    "trustno1-coder/victory-nvidia": {
+      "builds": {
+        "git:00000000000000000000000000000000000000b2": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": "metalfx",
+                "fg": false,
+                "run": "crossover",
+                "os": "macos"
+              },
+              "gpu": "M2 Pro class",
+              "n": 2,
+              "pcs": 1,
+              "level": "early",
+              "fps": {
+                "med": 29.5,
+                "iqr": [
+                  29.3,
+                  29.8
+                ],
+                "p1": 17.5,
+                "n": 2
+              },
+              "hours": 0.8,
+              "crashes_per_hour": 0,
+              "mem": {
+                "ram_med": 14.2,
+                "ram_p90": 14.2,
+                "vram_med": null,
+                "vram_p90": null,
+                "vram_limit_share": null
+              },
+              "tel": {
+                "ttff_med": null,
+                "pcache_hit_med": null,
+                "prefused_share": null,
+                "devrm_per_hour": null,
+                "dips_per_hour_med": 2.57
+              },
+              "kp": {}
+            }
+          ]
+        },
+        "git:3f9c2e1a7b4d5c6e8f9a0b1c2d3e4f5a6b7c8d9e": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": "dlss-q",
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "Microsoft Basic Render Driver class",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": "dlss-q",
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4060 Ti / 3070 tier",
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
+              "fps": {
+                "med": 42,
+                "iqr": [
+                  41.5,
+                  42.5
+                ],
+                "p1": 22,
+                "n": 2
+              },
+              "hours": 0.9,
+              "crashes_per_hour": 0,
+              "mem": {
+                "ram_med": 11.4,
+                "ram_p90": 11.4,
+                "vram_med": 9.8,
+                "vram_p90": 9.8,
+                "vram_limit_share": 0
+              },
+              "tel": {
+                "ttff_med": 41.5,
+                "pcache_hit_med": 0.94,
+                "prefused_share": 0,
+                "devrm_per_hour": 0,
+                "dips_per_hour_med": 6.99
+              },
+              "kp": {}
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": "dlss-q",
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4060 class",
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
+              "fps": {
+                "med": 34,
+                "iqr": [
+                  33.5,
+                  34.5
+                ],
+                "p1": 22,
+                "n": 2
+              },
+              "hours": 0.9,
+              "crashes_per_hour": 0,
+              "mem": {
+                "ram_med": 11.4,
+                "ram_p90": 11.4,
+                "vram_med": 9.8,
+                "vram_p90": 9.8,
+                "vram_limit_share": 0
+              },
+              "tel": {
+                "ttff_med": 41.5,
+                "pcache_hit_med": 0.94,
+                "prefused_share": 0,
+                "devrm_per_hour": 0,
+                "dips_per_hour_med": 6.99
+              },
+              "kp": {}
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": "dlss-q",
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4070 class",
+              "n": 5,
+              "pcs": 3,
+              "level": "full",
+              "fps": {
+                "med": 48,
+                "iqr": [
+                  46,
+                  50
+                ],
+                "p1": 22,
+                "n": 5
+              },
+              "hours": 2.1,
+              "crashes_per_hour": 0.47,
+              "mem": {
+                "ram_med": 11.4,
+                "ram_p90": 11.4,
+                "vram_med": 9.8,
+                "vram_p90": 9.8,
+                "vram_limit_share": 0.2
+              },
+              "tel": {
+                "ttff_med": 41.5,
+                "pcache_hit_med": 0.94,
+                "prefused_share": 0,
+                "devrm_per_hour": 0,
+                "dips_per_hour_med": 6.99
+              },
+              "kp": {
+                "victory-nvidia-commit-pipeline-workers": 0.2
+              }
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": "dlss-q",
+                "fg": true,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4070 class",
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
+              "fps": {
+                "med": 90,
+                "iqr": [
+                  89,
+                  91
+                ],
+                "p1": 52,
+                "n": 2
+              },
+              "hours": 0.9,
+              "crashes_per_hour": 0,
+              "mem": {
+                "ram_med": 11.4,
+                "ram_p90": 11.4,
+                "vram_med": 9.8,
+                "vram_p90": 9.8,
+                "vram_limit_share": 0
+              },
+              "tel": {
+                "ttff_med": 41.5,
+                "pcache_hit_med": 0.94,
+                "prefused_share": 0,
+                "devrm_per_hour": 0,
+                "dips_per_hour_med": 6.99
+              },
+              "kp": {}
+            }
+          ]
+        }
+      }
+    }
+  }
+}

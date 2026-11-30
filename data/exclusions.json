@@ -1,0 +1,6 @@
+{
+  "_about": "Reviewed exclusions. users: numeric GitHub account ids whose contributions are deleted and new ones refused (also used for deletion requests). launcher_versions: launcher versions whose measurement was wrong; their contributions are kept but left out of the aggregate, and new ones are refused. contributions: written by the Action when an issue gets the exclude label; a resubmission with the same key stays out. Edit users and launcher_versions by pull request.",
+  "users": [],
+  "launcher_versions": [],
+  "contributions": []
+}

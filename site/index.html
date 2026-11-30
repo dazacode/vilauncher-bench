@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VILauncher community benchmark</title>
+<meta name="description" content="Frame rate, stability and memory measured by VILauncher on players' PCs, shared through public GitHub issues.">
+<style>
+  :root { color-scheme: light dark; --fg: #1d1d1f; --muted: #5f6368; --bg: #fdfdfc; --line: #d9d9d6; --link: #0b57d0; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e8e8e6; --muted: #a3a3a0; --bg: #161615; --line: #3a3a38; --link: #8ab4f8; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+  h1 { font-size: 1.6rem; margin: 0 0 .25rem; }
+  h2 { font-size: 1.1rem; margin: 2rem 0 .5rem; }
+  p, li { color: var(--fg); }
+  .lede { color: var(--muted); margin-top: 0; }
+  a { color: var(--link); }
+  code { font: .9em ui-monospace, SFMono-Regular, Consolas, monospace; }
+  ul { padding-left: 1.2rem; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>VILauncher community benchmark</h1>
+  <p class="lede">Frame rate, stability and memory that VILauncher measured on players' own PCs, shared one session at a time as public GitHub issues.</p>
+
+  <p>The data: <a href="aggregate.json"><code>aggregate.json</code></a> (schema of a submission: <a href="bench-v1.schema.json"><code>bench-v1.schema.json</code></a>). Source, contributions and method: <a href="https://github.com/dazacode/vilauncher-bench">github.com/dazacode/vilauncher-bench</a>.</p>
+
+  <h2>How the numbers are made</h2>
+  <ul>
+    <li>Nothing is typed by the player. VILauncher measures the session and detects the hardware; the player chooses only whether to share it.</li>
+    <li>An Action checks each submission (schema, internal consistency, account at least 30 days old) and keeps one contribution per account, build, GPU model and configuration. A newer one replaces the older.</li>
+    <li>Results are grouped by project, build commit, configuration (ray tracing, upscaler, frame generation, OS and compatibility runner, each its own row) and GPU class. A model with fewer than 2 accounts in a row is shown under its tier.</li>
+    <li>Every account counts once with equal weight. A row shows the median and interquartile range of the contributors' median frame rates, the median 1&nbsp;% low, crashes per hour over uncapped session time, memory medians and 90th percentiles, and the share of sessions that reached the card's memory limit.</li>
+    <li>Below 2 accounts a row shows only its count. From 2 accounts it is <em>early data</em>; from 5 accounts on 3 different PCs it is a <em>full result</em>. That is a reliability floor, not anonymity.</li>
+    <li>The 1&nbsp;% low is the 1&nbsp;% low <em>of the renderer's readings</em>, each an average over a short interval. It is smoother than a frame-time tool's 1&nbsp;% low; do not compare the two.</li>
+  </ul>
+
+  <h2>Privacy</h2>
+  <p>Every contribution is a public issue tied to the GitHub account that opened it. The repo stores contributions under the numeric account id only; this file has no ids, names, issue numbers or times. To have your contributions removed, open a <a href="https://github.com/dazacode/vilauncher-bench/issues/new?template=deletion.yml">deletion request</a>.</p>
+
+  <hr>
+  <p class="lede">Problems with the launcher go to <a href="https://github.com/dazacode/vilauncher/issues">dazacode/vilauncher</a>.</p>
+</main>
+</body>
+</html>

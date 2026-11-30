@@ -1,0 +1,52 @@
+name: Rebuild and publish
+
+# After a push to main (an exclusions or tier change by pull request, or a code change): prune
+# what the exclusions remove, rebuild data/aggregate.json, commit it if it changed, deploy Pages.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    concurrency:
+      group: bench-data
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 20
+      - name: Rebuild, commit and push
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            node scripts/aggregate.mjs
+            git add data
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -q -m 'Benchmark data: rebuild after exclusions or tier change'
+            if git push -q origin HEAD:main; then exit 0; fi
+            echo "push rejected, retrying ($attempt)"
+          done
+          exit 1
+
+  deploy:
+    needs: rebuild
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A problem with VILauncher
+    url: https://github.com/dazacode/vilauncher/issues
+    about: Bugs, crashes and questions about the launcher go to its own issue tracker.

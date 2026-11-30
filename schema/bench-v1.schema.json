@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dazacode.github.io/vilauncher-bench/bench-v1.schema.json",
+  "title": "VILauncher community benchmark submission, bench-v1",
+  "description": "One measured play session. Every key is required; a key whose value is unknown is sent as null where the type allows it. No other keys are allowed. Cross-field rules that JSON Schema cannot express (lows order, average within the bands, bands sum, reading count, reading window, memory within totals, telemetry counts, runner only on macOS) are listed in README.md and enforced by lib/validate.mjs.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["v", "lv", "p", "b", "os", "osb", "run", "gpu", "gvend", "drv", "vram", "ram", "cpu", "cfg", "fps", "len", "exit", "mem", "tel", "diag", "log"],
+  "properties": {
+    "v": { "const": 1, "description": "Schema version." },
+    "lv": {
+      "type": "string",
+      "maxLength": 32,
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(-[0-9A-Za-z.-]+)?(\\+[0-9A-Za-z.-]+)?$",
+      "description": "Launcher version (semver)."
+    },
+    "p": {
+      "type": "string",
+      "maxLength": 140,
+      "pattern": "^([a-z0-9][a-z0-9._-]{0,38}/[a-z0-9._-]{1,100}|h:[0-9a-f]{16})$",
+      "description": "Tracked repo as lowercase owner/name, or h: and 16 hex digits (salted SHA-256 of the repo URL) for an unlisted, private or local repo."
+    },
+    "b": {
+      "type": "string",
+      "pattern": "^(git:[0-9a-f]{40}|zip:[0-9a-f]{64})$",
+      "description": "Build: git: and the full commit hash, or zip: and the SHA-256 of the imported archive."
+    },
+    "os": { "enum": ["windows", "macos", "linux"] },
+    "osb": { "type": ["string", "null"], "minLength": 1, "maxLength": 64, "description": "OS build or version, e.g. 10.0.26100." },
+    "run": { "enum": ["crossover", "wine", "d3dmetal", null], "description": "macOS compatibility runner; null when native." },
+    "gpu": { "type": "string", "minLength": 1, "maxLength": 96, "description": "Main GPU model as the system names it." },
+    "gvend": { "enum": ["nvidia", "amd", "intel", "apple", "other"] },
+    "drv": { "type": ["string", "null"], "minLength": 1, "maxLength": 64, "description": "GPU driver version." },
+    "vram": { "type": "integer", "minimum": 0, "maximum": 256, "description": "Main GPU memory, whole GB." },
+    "ram": { "type": "integer", "minimum": 1, "maximum": 4096, "description": "System memory, whole GB." },
+    "cpu": { "type": "string", "minLength": 1, "maxLength": 96 },
+    "cfg": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["rt", "up", "fg", "preset", "scale", "ss", "msav"],
+      "description": "What the launcher started the build with; null = unknown.",
+      "properties": {
+        "rt": { "type": ["boolean", "null"], "description": "Ray tracing." },
+        "up": { "type": ["string", "null"], "maxLength": 32, "pattern": "^[a-z0-9][a-z0-9-]*$", "description": "Upscaler, e.g. dlss-q, fsr-b, metalfx, off." },
+        "fg": { "type": ["boolean", "null"], "description": "Frame generation. true is kept in its own bucket." },
+        "preset": { "type": ["string", "null"], "minLength": 1, "maxLength": 32 },
+        "scale": { "type": ["number", "null"], "minimum": 0.25, "maximum": 2, "description": "Render scale." },
+        "ss": { "type": ["boolean", "null"], "description": "Series S mode." },
+        "msav": { "type": ["string", "null"], "minLength": 1, "maxLength": 32, "description": "Memory saver level." }
+      }
+    },
+    "fps": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["n", "t0", "t1", "avg", "med", "p5", "p1", "bands", "iv"],
+      "description": "Frame-rate readings after the warm-up; null when there were none.",
+      "properties": {
+        "n": { "type": "integer", "minimum": 1, "maximum": 10000000, "description": "Reading count." },
+        "t0": { "type": "integer", "minimum": 0, "maximum": 31536000, "description": "Seconds from session start to the first reading used." },
+        "t1": { "type": "integer", "minimum": 0, "maximum": 31536000, "description": "Seconds from session start to the last reading used." },
+        "avg": { "type": "number", "minimum": 0, "maximum": 1000 },
+        "med": { "type": "number", "minimum": 0, "maximum": 1000 },
+        "p5": { "type": "number", "minimum": 0, "maximum": 1000, "description": "5 % low of readings." },
+        "p1": { "type": "number", "minimum": 0, "maximum": 1000, "description": "1 % low of readings." },
+        "bands": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": { "type": "integer", "minimum": 0, "maximum": 100 },
+          "description": "Percent of readings per band, in play_stats BANDS order: 60+, 30-60, 20-30, 10-20, 5-10, under 5."
+        },
+        "iv": { "type": ["number", "null"], "exclusiveMinimum": 0, "maximum": 3600, "description": "Measured median seconds between readings." }
+      }
+    },
+    "len": { "type": "integer", "minimum": 0, "maximum": 31536000, "description": "Session seconds, uncapped." },
+    "exit": { "enum": ["ok", "crash", "stopped", "killed", "unknown"] },
+    "mem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ram", "vram", "vlim"],
+      "properties": {
+        "ram": { "type": ["number", "null"], "minimum": 0, "maximum": 4104, "description": "Peak RAM of the game process, GB." },
+        "vram": { "type": ["number", "null"], "minimum": 0, "maximum": 256.5, "description": "Peak sampled video memory, GB (approximate)." },
+        "vlim": { "type": ["boolean", "null"], "description": "Reached about the card's limit." }
+      }
+    },
+    "tel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["rv", "ttff", "shp", "pmade", "ploaded", "prej", "prefused", "mguard", "devrm", "dips"],
+      "description": "Build telemetry; null = not printed by this build.",
+      "properties": {
+        "rv": { "type": ["string", "null"], "minLength": 1, "maxLength": 64, "description": "Renderer or build version." },
+        "ttff": { "type": ["number", "null"], "minimum": 0, "maximum": 86400, "description": "Seconds to first frame." },
+        "shp": { "type": ["number", "null"], "minimum": 0, "maximum": 86400, "description": "Seconds of launcher shader preparation before Play." },
+        "pmade": { "type": ["integer", "null"], "minimum": 0, "maximum": 10000000 },
+        "ploaded": { "type": ["integer", "null"], "minimum": 0, "maximum": 10000000 },
+        "prej": { "type": ["integer", "null"], "minimum": 0, "maximum": 10000000 },
+        "prefused": { "type": ["integer", "null"], "minimum": 0, "maximum": 10000000 },
+        "mguard": { "type": ["integer", "null"], "minimum": 0, "maximum": 10000000 },
+        "devrm": { "type": ["integer", "null"], "minimum": 0, "maximum": 1000 },
+        "dips": { "type": ["integer", "null"], "minimum": 0, "maximum": 10000000 }
+      }
+    },
+    "diag": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kp", "fix", "agi", "sw"],
+      "properties": {
+        "kp": {
+          "type": "array",
+          "maxItems": 16,
+          "items": { "type": "string", "minLength": 1, "maxLength": 64, "pattern": "^[A-Za-z0-9._-]+$" },
+          "description": "Known-problem ids that fired."
+        },
+        "fix": {
+          "type": "array",
+          "maxItems": 16,
+          "items": { "type": "string", "minLength": 1, "maxLength": 64, "pattern": "^[A-Za-z0-9._-]+$" },
+          "description": "Diagnose fix ids applied this session."
+        },
+        "agi": { "type": ["string", "null"], "minLength": 1, "maxLength": 32, "description": "Agility SDK version in use." },
+        "sw": { "type": "integer", "minimum": 0, "maximum": 1000, "description": "Count of launcher-applied VICTORY_ / KLBF_ switches." }
+      }
+    },
+    "log": { "type": "boolean", "description": "Whether a log file was saved for optional attachment." }
+  }
+}

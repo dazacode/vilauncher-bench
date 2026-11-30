@@ -1,0 +1,12 @@
+{
+  "name": "vilauncher-bench",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "aggregate": "node scripts/aggregate.mjs",
+    "check": "node --test && node scripts/aggregate.mjs --check",
+    "brigade": "node scripts/brigade.mjs"
+  }
+}

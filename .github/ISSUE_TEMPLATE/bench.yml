@@ -1,0 +1,36 @@
+name: Benchmark submission
+description: Share one play session measured by VILauncher (opened from the launcher's session summary).
+title: "Benchmark: "
+labels: [bench]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        VILauncher fills in the payload below. If the **Payload** box is empty, the link was too long: paste the payload from your clipboard (the launcher copied it there).
+
+        **This issue is public and shows your GitHub account.** Anyone can see the payload and link it to you. Only the issue as you open it is read; please don't edit it afterwards. Within a few minutes an Action comments with the result, then closes and locks the issue. The method and privacy notes are in the [README](https://github.com/dazacode/vilauncher-bench#readme).
+  - type: textarea
+    id: payload
+    attributes:
+      label: Payload
+      description: The measured session, exactly as VILauncher wrote it.
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log file (optional)
+      description: >-
+        To include the scrubbed log VILauncher saved, drag the .log file into this box. The Action checks it for
+        home-folder paths, user names, email, network addresses, GUIDs and serial numbers, and refuses the
+        submission on a hit. The log is never copied into this repo, but the file stays attached to this public issue.
+    validations:
+      required: false
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Public submission
+      options:
+        - label: I understand this issue is public and tied to my GitHub account, and that the payload is published in this repo.
+          required: true
