@@ -435,6 +435,47 @@
                 "run": null,
                 "os": "windows"
               },
+              "gpu": "RTX 3060 Ti class",
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
+              "fps": {
+                "med": 1.5,
+                "iqr": [
+                  0.8,
+                  2.2
+                ],
+                "p1": 0.2,
+                "n": 2
+              },
+              "hours": 0.2,
+              "crashes_per_hour": 4.68,
+              "mem": {
+                "ram_med": 14.1,
+                "ram_p90": 15.9,
+                "vram_med": 5.9,
+                "vram_p90": 6.1,
+                "vram_limit_share": 0
+              },
+              "tel": {
+                "ttff_med": 9.9,
+                "pcache_hit_med": 0,
+                "prefused_share": 1,
+                "devrm_per_hour": 0,
+                "dips_per_hour_med": 24.49
+              },
+              "kp": {
+                "log-commit-memory": 1
+              }
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
               "gpu": "RTX 4060 / 2080 tier",
               "n": 2,
               "pcs": 2,
@@ -477,37 +518,15 @@
                 "os": "windows"
               },
               "gpu": "RTX 4060 Ti / 3070 tier",
-              "n": 2,
-              "pcs": 2,
-              "level": "early",
-              "fps": {
-                "med": 1.1,
-                "iqr": [
-                  0.7,
-                  1.6
-                ],
-                "p1": 0.1,
-                "n": 2
-              },
-              "hours": 0.2,
-              "crashes_per_hour": 0,
-              "mem": {
-                "ram_med": 10.4,
-                "ram_p90": 15.2,
-                "vram_med": 3.4,
-                "vram_p90": 5.1,
-                "vram_limit_share": 0
-              },
-              "tel": {
-                "ttff_med": 6.3,
-                "pcache_hit_med": 0,
-                "prefused_share": 1,
-                "devrm_per_hour": 0,
-                "dips_per_hour_med": 51.22
-              },
-              "kp": {
-                "log-commit-memory": 1
-              }
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
             },
             {
               "cfg": {
