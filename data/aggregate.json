@@ -1476,6 +1476,47 @@
                 "run": null,
                 "os": "windows"
               },
+              "gpu": "RTX 3080 class",
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
+              "fps": {
+                "med": 304.4,
+                "iqr": [
+                  152.2,
+                  456.5
+                ],
+                "p1": 1.3,
+                "n": 2
+              },
+              "hours": 0.9,
+              "crashes_per_hour": 1.08,
+              "mem": {
+                "ram_med": 22.5,
+                "ram_p90": 24.5,
+                "vram_med": 7.5,
+                "vram_p90": 7.7,
+                "vram_limit_share": 0
+              },
+              "tel": {
+                "ttff_med": 1007.6,
+                "pcache_hit_med": 0.37,
+                "prefused_share": 0.5,
+                "devrm_per_hour": 0,
+                "dips_per_hour_med": 57.74
+              },
+              "kp": {
+                "log-commit-memory": 1
+              }
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
               "gpu": "RTX 4060 / 2080 tier",
               "n": 1,
               "pcs": 1,
@@ -1515,38 +1556,38 @@
                 "os": "windows"
               },
               "gpu": "RTX 4070 / 3080 tier",
-              "n": 4,
-              "pcs": 4,
+              "n": 3,
+              "pcs": 3,
               "level": "early",
               "fps": {
-                "med": 25,
+                "med": 30,
                 "iqr": [
-                  14.9,
-                  47.5
+                  25,
+                  65
                 ],
-                "p1": 4.9,
-                "n": 4
+                "p1": 7.6,
+                "n": 3
               },
               "hours": 2,
-              "crashes_per_hour": 1.97,
+              "crashes_per_hour": 1.52,
               "mem": {
-                "ram_med": 19.3,
-                "ram_p90": 20.5,
-                "vram_med": 8.4,
-                "vram_p90": 11.7,
+                "ram_med": 18.6,
+                "ram_p90": 20.3,
+                "vram_med": 9.4,
+                "vram_p90": 12,
                 "vram_limit_share": 0
               },
               "tel": {
-                "ttff_med": 84.1,
-                "pcache_hit_med": 0.94,
-                "prefused_share": 0.25,
-                "devrm_per_hour": 0.49,
-                "dips_per_hour_med": 13.52
+                "ttff_med": 129.4,
+                "pcache_hit_med": 1,
+                "prefused_share": 0.33,
+                "devrm_per_hour": 0.51,
+                "dips_per_hour_med": 9.14
               },
               "kp": {
                 "log-commit-memory": 1,
-                "log-device-removed": 0.25,
-                "log-unhandled-exception": 0.25
+                "log-device-removed": 0.33,
+                "log-unhandled-exception": 0.33
               }
             },
             {
