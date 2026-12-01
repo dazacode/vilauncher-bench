@@ -3050,29 +3050,29 @@
               "pcs": 2,
               "level": "early",
               "fps": {
-                "med": 284.2,
+                "med": 195.5,
                 "iqr": [
-                  150.4,
-                  417.9
+                  106.1,
+                  284.9
                 ],
-                "p1": 266,
+                "p1": 0.1,
                 "n": 2
               },
-              "hours": 0.3,
-              "crashes_per_hour": 3.25,
+              "hours": 0.9,
+              "crashes_per_hour": 1.12,
               "mem": {
-                "ram_med": 12.9,
-                "ram_p90": 20.3,
-                "vram_med": 3.8,
-                "vram_p90": 5.7,
+                "ram_med": 21.8,
+                "ram_p90": 22.1,
+                "vram_med": 6.4,
+                "vram_p90": 6.6,
                 "vram_limit_share": 0
               },
               "tel": {
-                "ttff_med": 2,
-                "pcache_hit_med": 0.05,
+                "ttff_med": 1.9,
+                "pcache_hit_med": 0.11,
                 "prefused_share": 0,
                 "devrm_per_hour": 0,
-                "dips_per_hour_med": 83.01
+                "dips_per_hour_med": 234.95
               },
               "kp": {
                 "log-commit-memory": 1,
