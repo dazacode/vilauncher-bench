@@ -1488,6 +1488,33 @@
         }
       }
     },
+    "mavis140/mavis-9070xt": {
+      "builds": {
+        "git:3904d230c8d398f21c55c910d11869d3746c5c2b": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": "fsr",
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4060 Ti / 3070 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "projectleonida/mandy": {
       "builds": {
         "git:12b3740a1503a03b74cdb62029ae893bc1be2a45": {
