@@ -1436,6 +1436,33 @@
         }
       }
     },
+    "tiadiff/victory-nvidia-lowstutter": {
+      "builds": {
+        "git:96a9f946e2b6e6ce291a30dda561805688469f09": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 2060 / 3060 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "trustno1-coder/victory-nvidia": {
       "builds": {
         "git:41adb55167fa778fcaa5dc36fa18a1fa8dacd657": {
