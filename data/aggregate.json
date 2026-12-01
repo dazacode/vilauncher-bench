@@ -457,6 +457,29 @@
     },
     "h:ba4a1cbdd27f92c0": {
       "builds": {
+        "git:297f58aee64f5141e6601909702ffeaf264565fc": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 2060 / 3060 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
         "git:32a688ad052aa4ab8177de185622c09ca7b8d24f": {
           "buckets": [
             {
