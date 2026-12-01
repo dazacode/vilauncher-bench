@@ -1515,6 +1515,33 @@
         }
       }
     },
+    "monte-alt/vesper": {
+      "builds": {
+        "git:6c09b001f3712da81c687b5157264312dfac1008": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4060 Ti / 3070 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "projectleonida/mandy": {
       "builds": {
         "git:12b3740a1503a03b74cdb62029ae893bc1be2a45": {
