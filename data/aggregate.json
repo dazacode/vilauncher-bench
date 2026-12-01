@@ -936,6 +936,25 @@
                 "run": null,
                 "os": "windows"
               },
+              "gpu": "RTX 4060 / 2080 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
               "gpu": "RTX 4060 Ti / 3070 tier",
               "n": 2,
               "pcs": 2,
