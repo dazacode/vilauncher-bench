@@ -1493,6 +1493,33 @@
         }
       }
     },
+    "readmet3xt-lab/foxhound": {
+      "builds": {
+        "git:ca686ed0affd81fb5931cc2ebbe18fcb4f058487": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4070 Super / 3090 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "slaktarn700/slaktarnvi": {
       "builds": {
         "git:1afad58b7a196650ba34b471adc0b8318b08e8d9": {
