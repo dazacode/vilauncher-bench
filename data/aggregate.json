@@ -3372,15 +3372,38 @@
                 "os": "windows"
               },
               "gpu": "RTX 4070 Super / 3090 tier",
-              "n": 1,
-              "pcs": 1,
-              "level": "none",
-              "fps": null,
-              "hours": null,
-              "crashes_per_hour": null,
-              "mem": null,
-              "tel": null,
-              "kp": null
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
+              "fps": {
+                "med": 305.3,
+                "iqr": [
+                  167.7,
+                  442.8
+                ],
+                "p1": 9.5,
+                "n": 2
+              },
+              "hours": 0.7,
+              "crashes_per_hour": 1.48,
+              "mem": {
+                "ram_med": 23.5,
+                "ram_p90": 28.1,
+                "vram_med": 6.8,
+                "vram_p90": 8.2,
+                "vram_limit_share": 0
+              },
+              "tel": {
+                "ttff_med": 7.8,
+                "pcache_hit_med": 0.48,
+                "prefused_share": 0,
+                "devrm_per_hour": 1.48,
+                "dips_per_hour_med": 38.71
+              },
+              "kp": {
+                "log-commit-memory": 1,
+                "log-device-removed": 0.5
+              }
             },
             {
               "cfg": {
