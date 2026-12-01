@@ -601,6 +601,33 @@
         }
       }
     },
+    "keel62155/victoryunified": {
+      "builds": {
+        "git:bfeb4aa9119c8a89c6fd68bf9de322191056c830": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4060 / 2080 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "kyles98/victory-neo": {
       "builds": {
         "git:298bdf7b78c76d191d41681d4d2a0bc54bd14c61": {
