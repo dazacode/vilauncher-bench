@@ -2431,16 +2431,39 @@
                 "run": null,
                 "os": "windows"
               },
-              "gpu": "RTX 4060 / 2080 tier",
-              "n": 1,
-              "pcs": 1,
-              "level": "none",
-              "fps": null,
-              "hours": null,
-              "crashes_per_hour": null,
-              "mem": null,
-              "tel": null,
-              "kp": null
+              "gpu": "RTX 4060 Laptop class",
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
+              "fps": {
+                "med": 12.7,
+                "iqr": [
+                  12.1,
+                  13.2
+                ],
+                "p1": 3.5,
+                "n": 2
+              },
+              "hours": 0.6,
+              "crashes_per_hour": 3.17,
+              "mem": {
+                "ram_med": 9.6,
+                "ram_p90": 9.8,
+                "vram_med": 7.3,
+                "vram_p90": 7.3,
+                "vram_limit_share": 0
+              },
+              "tel": {
+                "ttff_med": 8.1,
+                "pcache_hit_med": 0.55,
+                "prefused_share": 0,
+                "devrm_per_hour": 1.59,
+                "dips_per_hour_med": 78.21
+              },
+              "kp": {
+                "log-commit-memory": 1,
+                "log-device-removed": 0.5
+              }
             },
             {
               "cfg": {
