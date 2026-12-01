@@ -1280,6 +1280,33 @@
         }
       }
     },
+    "soldsawn/victory-nvidia-8gb": {
+      "builds": {
+        "git:c09a44e97df4170ef0caa8cc236f7cb46fd1ce90": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4060 / 2080 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "taynangt/vice-tay": {
       "builds": {
         "git:fe7c6e52198f2070805ffafc4e55a7163291bad0": {
