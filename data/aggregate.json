@@ -2190,6 +2190,33 @@
         }
       }
     },
+    "redlightdown/vividia": {
+      "builds": {
+        "git:17303cae3b2932b971be26d44aaa83bdf94d0234": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": null,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4060 Ti / 3070 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "reterrydavis/revictory": {
       "builds": {
         "git:925ac0a32f6a05c31373a2843bc555f57afba4f7": {
