@@ -2900,6 +2900,29 @@
     },
     "readmet3xt-lab/foxhound": {
       "builds": {
+        "git:7dbcdcb1db820785b7134db9a33a34c2c6a9b64d": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4060 / 2080 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
         "git:94c3c5f31748dbe11f7632b6f1e608f6c956a9f9": {
           "buckets": [
             {
