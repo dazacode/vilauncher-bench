@@ -3171,36 +3171,37 @@
                 "os": "windows"
               },
               "gpu": "RX 7900 XTX class",
-              "n": 2,
-              "pcs": 2,
+              "n": 3,
+              "pcs": 3,
               "level": "early",
               "fps": {
-                "med": 23.3,
+                "med": 22.2,
                 "iqr": [
-                  19.9,
-                  26.6
+                  19.4,
+                  26.1
                 ],
-                "p1": 5.3,
-                "n": 2
+                "p1": 2.5,
+                "n": 3
               },
-              "hours": 0.4,
+              "hours": 0.6,
               "crashes_per_hour": 0,
               "mem": {
-                "ram_med": 16.8,
-                "ram_p90": 22.8,
-                "vram_med": 10.1,
-                "vram_p90": 13.1,
+                "ram_med": 24.3,
+                "ram_p90": 25.3,
+                "vram_med": 9.4,
+                "vram_p90": 12.9,
                 "vram_limit_share": 0
               },
               "tel": {
                 "ttff_med": 6.2,
-                "pcache_hit_med": 0.51,
+                "pcache_hit_med": 0.09,
                 "prefused_share": 0,
                 "devrm_per_hour": 0,
-                "dips_per_hour_med": 9.94
+                "dips_per_hour_med": 19.89
               },
               "kp": {
-                "log-out-of-memory": 1
+                "log-commit-memory": 0.33,
+                "log-out-of-memory": 0.67
               }
             }
           ]
