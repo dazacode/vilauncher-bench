@@ -1784,6 +1784,29 @@
             }
           ]
         },
+        "git:9ad502e1404c0783e64f477599dc4a9c0e5ff0a9": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": null,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "Arc class",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
         "git:b1c9d0f310e088164b034797910dd245845df86c": {
           "buckets": [
             {
