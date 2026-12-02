@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "threshold": {
     "early": 2,
     "accounts": 5,
@@ -2043,6 +2043,29 @@
     "projectleonida/mandy": {
       "builds": {
         "git:12b3740a1503a03b74cdb62029ae893bc1be2a45": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4080 / 5070 Ti tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
+        "git:2705632c561ad9e176fcc05234b66d841aa66aa9": {
           "buckets": [
             {
               "cfg": {
