@@ -2521,16 +2521,30 @@
                 "run": null,
                 "os": "windows"
               },
-              "gpu": "RTX 4060 Ti / 3070 tier",
-              "n": 1,
-              "pcs": 1,
-              "level": "none",
+              "gpu": "RX 9060 XT class",
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
               "fps": null,
-              "hours": null,
-              "crashes_per_hour": null,
-              "mem": null,
-              "tel": null,
-              "kp": null
+              "hours": 0.2,
+              "crashes_per_hour": 4.57,
+              "mem": {
+                "ram_med": 16,
+                "ram_p90": 21.4,
+                "vram_med": 12.2,
+                "vram_p90": 12.6,
+                "vram_limit_share": 0
+              },
+              "tel": {
+                "ttff_med": null,
+                "pcache_hit_med": 0.4,
+                "prefused_share": null,
+                "devrm_per_hour": null,
+                "dips_per_hour_med": null
+              },
+              "kp": {
+                "log-out-of-memory": 0.5
+              }
             }
           ]
         }
