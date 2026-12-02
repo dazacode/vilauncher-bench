@@ -2863,33 +2863,52 @@
                 "os": "windows"
               },
               "gpu": "RTX 4080 / 5070 Ti tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RX 7900 XTX class",
               "n": 2,
               "pcs": 2,
               "level": "early",
               "fps": {
-                "med": 10,
+                "med": 23.3,
                 "iqr": [
-                  6.7,
-                  13.2
+                  19.9,
+                  26.6
                 ],
-                "p1": 5.8,
+                "p1": 5.3,
                 "n": 2
               },
-              "hours": 0.2,
+              "hours": 0.4,
               "crashes_per_hour": 0,
               "mem": {
-                "ram_med": 23.3,
-                "ram_p90": 24.1,
-                "vram_med": 12.6,
-                "vram_p90": 13.6,
+                "ram_med": 16.8,
+                "ram_p90": 22.8,
+                "vram_med": 10.1,
+                "vram_p90": 13.1,
                 "vram_limit_share": 0
               },
               "tel": {
-                "ttff_med": 6.9,
+                "ttff_med": 6.2,
                 "pcache_hit_med": 0.51,
                 "prefused_share": 0,
                 "devrm_per_hour": 0,
-                "dips_per_hour_med": 0
+                "dips_per_hour_med": 9.94
               },
               "kp": {
                 "log-out-of-memory": 1
