@@ -6746,6 +6746,33 @@
         }
       }
     },
+    "vix0e0e/victory-lite": {
+      "builds": {
+        "git:7b26ecbae1ada4f6015503439c1bba134f3b0213": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 2060 / 3060 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "wasdekeys/victory-low-end-pc": {
       "builds": {
         "git:30f7ed68440577e8b1b3672ed72d8b066288d3d4": {
