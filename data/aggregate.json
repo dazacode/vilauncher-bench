@@ -2646,29 +2646,29 @@
               "pcs": 2,
               "level": "early",
               "fps": {
-                "med": 10.1,
+                "med": 10,
                 "iqr": [
-                  6.8,
-                  13.5
+                  6.7,
+                  13.2
                 ],
-                "p1": 2.9,
+                "p1": 5.8,
                 "n": 2
               },
               "hours": 0.2,
               "crashes_per_hour": 0,
               "mem": {
-                "ram_med": 23.9,
-                "ram_p90": 25.2,
-                "vram_med": 12,
-                "vram_p90": 12.5,
+                "ram_med": 23.3,
+                "ram_p90": 24.1,
+                "vram_med": 12.6,
+                "vram_p90": 13.6,
                 "vram_limit_share": 0
               },
               "tel": {
-                "ttff_med": 6.7,
-                "pcache_hit_med": 0.21,
+                "ttff_med": 6.9,
+                "pcache_hit_med": 0.51,
                 "prefused_share": 0,
                 "devrm_per_hour": 0,
-                "dips_per_hour_med": 57.83
+                "dips_per_hour_med": 0
               },
               "kp": {
                 "log-out-of-memory": 1
