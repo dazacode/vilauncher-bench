@@ -3067,18 +3067,18 @@
               "pcs": 2,
               "level": "early",
               "fps": null,
-              "hours": 0.4,
-              "crashes_per_hour": 2.3,
+              "hours": 0.3,
+              "crashes_per_hour": 3.21,
               "mem": {
-                "ram_med": 7.1,
-                "ram_p90": 9.2,
-                "vram_med": 6.5,
-                "vram_p90": 10.3,
+                "ram_med": 7.7,
+                "ram_p90": 10.3,
+                "vram_med": 6.4,
+                "vram_p90": 10.2,
                 "vram_limit_share": 0
               },
               "tel": {
                 "ttff_med": null,
-                "pcache_hit_med": 0.33,
+                "pcache_hit_med": 0.75,
                 "prefused_share": null,
                 "devrm_per_hour": null,
                 "dips_per_hour_med": null
