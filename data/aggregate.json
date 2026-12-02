@@ -436,6 +436,33 @@
         }
       }
     },
+    "h:4f7018afeb92611b": {
+      "builds": {
+        "zip:6482780b9d2505e1a2c0d8f3bce982c9739e62dbf1e7b02b71dacffa3a9d4db1": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": "dlss-p",
+                "fg": true,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4070 / 3080 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "h:594822c3ec96eeb1": {
       "builds": {
         "git:d75ed49b328fe837ab03c253c1487a3784a16ce1": {
