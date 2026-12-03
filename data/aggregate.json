@@ -900,6 +900,33 @@
         }
       }
     },
+    "h:9cc0a6ffddbacc4e": {
+      "builds": {
+        "git:985a1dd35f7f3ffbde313e853c4a2906cfff970a": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4070 Super / 3090 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "h:ba4a1cbdd27f92c0": {
       "builds": {
         "git:297f58aee64f5141e6601909702ffeaf264565fc": {
