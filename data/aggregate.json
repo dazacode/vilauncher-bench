@@ -3286,22 +3286,41 @@
                 "os": "windows"
               },
               "gpu": "RTX 4080 / 5070 Ti tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RX 9070 XT class",
               "n": 2,
               "pcs": 2,
               "level": "early",
               "fps": null,
-              "hours": 0.1,
-              "crashes_per_hour": 17.48,
+              "hours": 0.6,
+              "crashes_per_hour": 1.63,
               "mem": {
-                "ram_med": 12.3,
-                "ram_p90": 22.1,
-                "vram_med": 12,
-                "vram_p90": 12,
+                "ram_med": 11.2,
+                "ram_p90": 20.1,
+                "vram_med": 11.5,
+                "vram_p90": 11.5,
                 "vram_limit_share": 0
               },
               "tel": {
                 "ttff_med": null,
-                "pcache_hit_med": 0.09,
+                "pcache_hit_med": 0.75,
                 "prefused_share": null,
                 "devrm_per_hour": null,
                 "dips_per_hour_med": null
