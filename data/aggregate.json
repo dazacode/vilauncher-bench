@@ -3531,25 +3531,6 @@
                 "run": null,
                 "os": "windows"
               },
-              "gpu": "RTX 4060 / 2080 tier",
-              "n": 1,
-              "pcs": 1,
-              "level": "none",
-              "fps": null,
-              "hours": null,
-              "crashes_per_hour": null,
-              "mem": null,
-              "tel": null,
-              "kp": null
-            },
-            {
-              "cfg": {
-                "rt": false,
-                "up": null,
-                "fg": false,
-                "run": null,
-                "os": "windows"
-              },
               "gpu": "RTX 4060 Ti / 3070 tier",
               "n": 1,
               "pcs": 1,
@@ -3579,6 +3560,49 @@
               "mem": null,
               "tel": null,
               "kp": null
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 5060 Laptop class",
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
+              "fps": {
+                "med": 7.9,
+                "iqr": [
+                  4,
+                  11.7
+                ],
+                "p1": 5.7,
+                "n": 2
+              },
+              "hours": 0.2,
+              "crashes_per_hour": 9.65,
+              "mem": {
+                "ram_med": 8.3,
+                "ram_p90": 9.3,
+                "vram_med": 6.7,
+                "vram_p90": 6.7,
+                "vram_limit_share": 0
+              },
+              "tel": {
+                "ttff_med": 7.5,
+                "pcache_hit_med": 0.03,
+                "prefused_share": 0,
+                "devrm_per_hour": 0,
+                "dips_per_hour_med": 0
+              },
+              "kp": {
+                "log-cache-rejected": 0.5,
+                "log-commit-memory": 1,
+                "log-unhandled-exception": 0.5
+              }
             }
           ]
         },
