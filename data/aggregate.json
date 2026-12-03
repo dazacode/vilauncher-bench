@@ -7155,6 +7155,33 @@
           ]
         }
       }
+    },
+    "xcl-dev/xcl": {
+      "builds": {
+        "git:a815de932c4dc8da3b383ca44f4b094aa406fec9": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "GTX 1060 class",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
     }
   }
 }
