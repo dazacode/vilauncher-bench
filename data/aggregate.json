@@ -3724,6 +3724,29 @@
     },
     "reterrydavis/revictory": {
       "builds": {
+        "git:631b2ed4f2c3e41b7115198913c857a9310389c7": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4060 Ti / 3070 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
         "git:925ac0a32f6a05c31373a2843bc555f57afba4f7": {
           "buckets": [
             {
