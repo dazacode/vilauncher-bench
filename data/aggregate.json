@@ -3321,17 +3321,17 @@
                 "os": "windows"
               },
               "gpu": "RTX 4060 Ti / 3070 tier",
-              "n": 3,
-              "pcs": 3,
+              "n": 2,
+              "pcs": 2,
               "level": "early",
               "fps": null,
-              "hours": 0.5,
-              "crashes_per_hour": 2.07,
+              "hours": 0.4,
+              "crashes_per_hour": 2.47,
               "mem": {
-                "ram_med": 11.2,
-                "ram_p90": 12.2,
-                "vram_med": 6.2,
-                "vram_p90": 8.2,
+                "ram_med": 10.6,
+                "ram_p90": 11.1,
+                "vram_med": 7.5,
+                "vram_p90": 8.5,
                 "vram_limit_share": 0
               },
               "tel": {
@@ -3342,7 +3342,7 @@
                 "dips_per_hour_med": null
               },
               "kp": {
-                "log-out-of-memory": 0.33
+                "log-out-of-memory": 0.5
               }
             },
             {
@@ -3382,6 +3382,37 @@
               "mem": null,
               "tel": null,
               "kp": null
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 5060 class",
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
+              "fps": null,
+              "hours": 0.1,
+              "crashes_per_hour": 0,
+              "mem": {
+                "ram_med": 10,
+                "ram_p90": 12,
+                "vram_med": 5.2,
+                "vram_p90": 5.8,
+                "vram_limit_share": 0
+              },
+              "tel": {
+                "ttff_med": null,
+                "pcache_hit_med": 0.08,
+                "prefused_share": null,
+                "devrm_per_hour": null,
+                "dips_per_hour_med": null
+              },
+              "kp": {}
             },
             {
               "cfg": {
