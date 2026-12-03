@@ -351,6 +351,33 @@
         }
       }
     },
+    "h:29e01e5fb40217d8": {
+      "builds": {
+        "git:842767a8e4a51ba3e342355176dd91e7d4d5147b": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4080 / 5070 Ti tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "h:3ca3f3cdb3c003be": {
       "builds": {
         "git:0ff8a532ff9ba4ef6c94210afb46fc592cad017b": {
