@@ -1283,6 +1283,29 @@
     },
     "kyles98/victory-neo": {
       "builds": {
+        "git:041a95927095f85886df9b36ae58fe9cd393c7d6": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": null,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4080 / 5070 Ti tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
         "git:1b69414324919d8de64dd423c5417cdf7273dd24": {
           "buckets": [
             {
