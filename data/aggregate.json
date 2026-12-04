@@ -3365,15 +3365,29 @@
                 "os": "windows"
               },
               "gpu": "RTX 2060 / 3060 tier",
-              "n": 1,
-              "pcs": 1,
-              "level": "none",
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
               "fps": null,
-              "hours": null,
-              "crashes_per_hour": null,
-              "mem": null,
-              "tel": null,
-              "kp": null
+              "hours": 0.4,
+              "crashes_per_hour": 2.82,
+              "mem": {
+                "ram_med": 17.3,
+                "ram_p90": 22.5,
+                "vram_med": 5.2,
+                "vram_p90": 6.4,
+                "vram_limit_share": 0
+              },
+              "tel": {
+                "ttff_med": null,
+                "pcache_hit_med": 0.24,
+                "prefused_share": null,
+                "devrm_per_hour": null,
+                "dips_per_hour_med": null
+              },
+              "kp": {
+                "log-out-of-memory": 0.5
+              }
             },
             {
               "cfg": {
