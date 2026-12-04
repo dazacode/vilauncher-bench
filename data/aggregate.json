@@ -3023,6 +3023,29 @@
     },
     "monte-alt/vesper": {
       "builds": {
+        "git:088677430652670d4633a808886cd0862c8ee0f1": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "GTX 1660 Super / RTX 3050 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
         "git:6c09b001f3712da81c687b5157264312dfac1008": {
           "buckets": [
             {
