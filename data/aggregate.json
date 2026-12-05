@@ -3087,6 +3087,25 @@
                 "run": null,
                 "os": "windows"
               },
+              "gpu": "GTX 1650 / RX 6400 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
               "gpu": "GTX 1660 Super / RTX 3050 tier",
               "n": 1,
               "pcs": 1,
