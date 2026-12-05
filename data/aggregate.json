@@ -6775,31 +6775,32 @@
               "pcs": 2,
               "level": "early",
               "fps": {
-                "med": 305.3,
+                "med": 304.2,
                 "iqr": [
-                  167.7,
-                  442.8
+                  166.1,
+                  442.3
                 ],
-                "p1": 9.5,
+                "p1": 8.7,
                 "n": 2
               },
-              "hours": 0.7,
-              "crashes_per_hour": 1.48,
+              "hours": 0.6,
+              "crashes_per_hour": 1.55,
               "mem": {
-                "ram_med": 23.5,
-                "ram_p90": 28.1,
-                "vram_med": 6.8,
-                "vram_p90": 8.2,
+                "ram_med": 24.4,
+                "ram_p90": 29.7,
+                "vram_med": 7.3,
+                "vram_p90": 9.1,
                 "vram_limit_share": 0
               },
               "tel": {
-                "ttff_med": 7.8,
-                "pcache_hit_med": 0.48,
+                "ttff_med": 7.9,
+                "pcache_hit_med": 0.11,
                 "prefused_share": 0,
-                "devrm_per_hour": 1.48,
+                "devrm_per_hour": 1.55,
                 "dips_per_hour_med": 38.71
               },
               "kp": {
+                "log-cache-rejected": 0.5,
                 "log-commit-memory": 1,
                 "log-device-removed": 0.5
               }
