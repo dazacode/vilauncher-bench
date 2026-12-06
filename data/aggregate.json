@@ -716,6 +716,33 @@
         }
       }
     },
+    "h:40759df7a44ff71f": {
+      "builds": {
+        "zip:26eab6af6213767b671ca43051541e0bad38ee9a826b1352a8aa4a9d1e2b02bd": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4080 / 5070 Ti tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "h:461cc27fe81004cc": {
       "builds": {
         "git:2cf103c10a7ec983f980a07faacfeb90f34eca26": {
@@ -1822,6 +1849,33 @@
                 "log-device-removed": 1,
                 "log-out-of-memory": 0.5
               }
+            }
+          ]
+        }
+      }
+    },
+    "h:ce386df5d924df8e": {
+      "builds": {
+        "zip:2cb011881e3482ab604f548123cbe348fdf8f82d486e1332cb279ef0a4adc80e": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4070 Super / 3090 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
             }
           ]
         }
