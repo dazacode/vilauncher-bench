@@ -5500,6 +5500,29 @@
             }
           ]
         },
+        "git:ba7996164180c35244f7f1e8b969b651e9b1b88a": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4060 Ti / 3070 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
         "git:ca49e25940b51315b5cb112380c91141294eeef3": {
           "buckets": [
             {
