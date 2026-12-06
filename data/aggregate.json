@@ -1373,6 +1373,33 @@
         }
       }
     },
+    "h:b8b07b391eeaf928": {
+      "builds": {
+        "zip:05085673fa30bb66be41a47a4c8bc010a8966e5ff83d64bdae4064233a4ffb20": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "unknown class",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "h:ba4a1cbdd27f92c0": {
       "builds": {
         "git:297f58aee64f5141e6601909702ffeaf264565fc": {
