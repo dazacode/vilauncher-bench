@@ -3291,6 +3291,29 @@
             }
           ]
         },
+        "git:98198021163cf9bb55757e1c5e487ffc9de25184": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": true,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4070 / 3080 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
         "git:99c949388714ca6fc7320ad143446981b052afeb": {
           "buckets": [
             {
