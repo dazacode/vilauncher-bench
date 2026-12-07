@@ -1532,6 +1532,33 @@
         }
       }
     },
+    "h:82b535341dfca473": {
+      "builds": {
+        "git:1a285779067b182b4b155840e0353e1409c2f390": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4060 / 2080 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "h:8b560a8e650a22e1": {
       "builds": {
         "git:80977a064ff6130f837791711d5878886eb2794e": {
