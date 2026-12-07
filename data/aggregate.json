@@ -8042,6 +8042,25 @@
                 "run": null,
                 "os": "windows"
               },
+              "gpu": "GTX 1660 Super / RTX 3050 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": null,
+                "run": null,
+                "os": "windows"
+              },
               "gpu": "RTX 2060 / 3060 tier",
               "n": 1,
               "pcs": 1,
