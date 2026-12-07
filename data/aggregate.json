@@ -3753,6 +3753,33 @@
         }
       }
     },
+    "larpcity/larp": {
+      "builds": {
+        "git:345fcde44a671b57ef3ff3a296e7d5cc6acb6d90": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4080 / 5070 Ti tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "leandroazc/azc-low-end": {
       "builds": {
         "git:49069dfc024f8cb0eabc68928d2fdd7664fe140c": {
