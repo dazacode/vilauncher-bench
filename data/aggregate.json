@@ -8712,15 +8712,38 @@
                 "os": "windows"
               },
               "gpu": "RTX 4070 / 3080 tier",
-              "n": 1,
-              "pcs": 1,
-              "level": "none",
-              "fps": null,
-              "hours": null,
-              "crashes_per_hour": null,
-              "mem": null,
-              "tel": null,
-              "kp": null
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
+              "fps": {
+                "med": 312.2,
+                "iqr": [
+                  156.3,
+                  468.2
+                ],
+                "p1": 3.9,
+                "n": 2
+              },
+              "hours": 1.8,
+              "crashes_per_hour": 0.54,
+              "mem": {
+                "ram_med": 21.5,
+                "ram_p90": 23.6,
+                "vram_med": 6.7,
+                "vram_p90": 7,
+                "vram_limit_share": 0
+              },
+              "tel": {
+                "ttff_med": 7.8,
+                "pcache_hit_med": 0.45,
+                "prefused_share": 0,
+                "devrm_per_hour": 0.54,
+                "dips_per_hour_med": 136.1
+              },
+              "kp": {
+                "log-commit-memory": 1,
+                "log-device-removed": 0.5
+              }
             },
             {
               "cfg": {
