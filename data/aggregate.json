@@ -1606,15 +1606,23 @@
                 "os": "windows"
               },
               "gpu": "RTX 4060 Ti / 3070 tier",
-              "n": 1,
-              "pcs": 1,
-              "level": "none",
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
               "fps": null,
-              "hours": null,
-              "crashes_per_hour": null,
-              "mem": null,
+              "hours": 2.4,
+              "crashes_per_hour": 0,
+              "mem": {
+                "ram_med": 10.8,
+                "ram_p90": 12.3,
+                "vram_med": 6.1,
+                "vram_p90": 6.3,
+                "vram_limit_share": 0
+              },
               "tel": null,
-              "kp": null
+              "kp": {
+                "log-device-removed": 0.5
+              }
             }
           ]
         },
