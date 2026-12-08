@@ -4309,19 +4309,17 @@
               "pcs": 2,
               "level": "early",
               "fps": null,
-              "hours": 1.5,
-              "crashes_per_hour": 1.34,
+              "hours": 1,
+              "crashes_per_hour": 1.93,
               "mem": {
-                "ram_med": 12.3,
-                "ram_p90": 13,
-                "vram_med": 13.8,
-                "vram_p90": 14,
+                "ram_med": 10.5,
+                "ram_p90": 11.1,
+                "vram_med": 9.7,
+                "vram_p90": 13.1,
                 "vram_limit_share": 0
               },
               "tel": null,
-              "kp": {
-                "log-device-removed": 0.5
-              }
+              "kp": {}
             }
           ]
         }
