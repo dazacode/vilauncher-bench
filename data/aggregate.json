@@ -2021,6 +2021,33 @@
         }
       }
     },
+    "h:910658c1a9591335": {
+      "builds": {
+        "zip:557515531dfead1b4f31aa9c9c2bbf890ce010276a8481dc8a60815eca576978": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4070 / 3080 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "h:9cc0a6ffddbacc4e": {
       "builds": {
         "git:985a1dd35f7f3ffbde313e853c4a2906cfff970a": {
