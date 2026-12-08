@@ -447,6 +447,33 @@
         }
       }
     },
+    "h:26caf211937b5ea7": {
+      "builds": {
+        "zip:97df3ef65e18c080161a25b0e81aa84a33f69d8b558078d3e914d254187bd81f": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": "fsr",
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4060 Ti / 3070 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "h:29e01e5fb40217d8": {
       "builds": {
         "git:842767a8e4a51ba3e342355176dd91e7d4d5147b": {
