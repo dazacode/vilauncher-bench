@@ -2405,6 +2405,33 @@
         }
       }
     },
+    "h:94a4fd8f2f59ac16": {
+      "builds": {
+        "zip:e767d83f171e1fbbe5526382f6fc766b973d24fcb01e4c45d59fa1bdea256f73": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 2060 / 3060 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "h:9cc0a6ffddbacc4e": {
       "builds": {
         "git:985a1dd35f7f3ffbde313e853c4a2906cfff970a": {
