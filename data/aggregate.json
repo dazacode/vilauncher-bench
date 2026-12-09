@@ -2958,6 +2958,33 @@
         }
       }
     },
+    "h:e75b8c108cc6b558": {
+      "builds": {
+        "zip:e767d83f171e1fbbe5526382f6fc766b973d24fcb01e4c45d59fa1bdea256f73": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RX 7700S class",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "h:f094859aa91d5716": {
       "builds": {
         "git:350fbe0e9077f8d502fb3d9b36976da550292570": {
