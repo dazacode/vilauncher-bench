@@ -144,6 +144,33 @@
     "RX 9070 XT": "RTX 4080 / 5070 Ti tier"
   },
   "projects": {
+    "androtim/minixs": {
+      "builds": {
+        "git:92e2f33f07bee8cdea04bf3d70dcb55a74034539": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4090 / 5090 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "didgori-1121/victory-lite": {
       "builds": {
         "git:277931dd85433ed4da759424cd2bf9f275b99dd7": {
