@@ -7023,6 +7023,29 @@
             }
           ]
         },
+        "git:dd307da3d8d33d38b29e1eb2dabd3cb9c9ac0967": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "GTX 1080 Ti class",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
         "git:df6b5f70c76d49f05e160ce759783450fcd9daf8": {
           "buckets": [
             {
