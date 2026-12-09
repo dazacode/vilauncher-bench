@@ -7301,6 +7301,33 @@
         }
       }
     },
+    "rezongithub/victory-lap": {
+      "builds": {
+        "git:965173199d7da984c6ec641f97b856789f0aa167": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "Arc 140V class",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "slaktarn700/slaktarnvi": {
       "builds": {
         "git:1afad58b7a196650ba34b471adc0b8318b08e8d9": {
