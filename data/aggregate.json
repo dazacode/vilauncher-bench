@@ -5286,6 +5286,29 @@
             }
           ]
         },
+        "git:f2f86d229bd87f8bbf197ce9347e23376d26b4d5": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "GTX 1660 Super / RTX 3050 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
         "git:f9d8aeef342a809195cc261b1c57cee183646c4f": {
           "buckets": [
             {
