@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "threshold": {
     "early": 2,
     "accounts": 5,
@@ -1823,6 +1823,33 @@
                 "os": "windows"
               },
               "gpu": "RTX 4070 / 3080 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
+    "h:7796efaf0666c5b7": {
+      "builds": {
+        "zip:6038e5e303c7c490bf4d4977410b5cc571e04837583ec04da2988203399d797d": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4070 Super / 3090 tier",
               "n": 1,
               "pcs": 1,
               "level": "none",
