@@ -3189,6 +3189,33 @@
         }
       }
     },
+    "justnowaa/justcity": {
+      "builds": {
+        "git:448a2a8c4d30c0520d79aebd9e34be2e2d3b2740": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": null,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4090 / 5090 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "keel62155/victoryunified": {
       "builds": {
         "git:bfeb4aa9119c8a89c6fd68bf9de322191056c830": {
