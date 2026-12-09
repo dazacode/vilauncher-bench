@@ -4670,6 +4670,29 @@
     },
     "larpcity/larp": {
       "builds": {
+        "git:038c34ec15f6b2d7be508ca55ac2107bce38ffdd": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 2060 / 3060 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
         "git:345fcde44a671b57ef3ff3a296e7d5cc6acb6d90": {
           "buckets": [
             {
