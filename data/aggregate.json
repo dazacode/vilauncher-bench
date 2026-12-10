@@ -9818,6 +9818,25 @@
                 "run": null,
                 "os": "windows"
               },
+              "gpu": "GTX 1070 Ti class",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": null,
+                "run": null,
+                "os": "windows"
+              },
               "gpu": "GTX 1650 / RX 6400 tier",
               "n": 1,
               "pcs": 1,
