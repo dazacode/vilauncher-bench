@@ -2334,6 +2334,29 @@
             }
           ]
         },
+        "git:d6fd6e06a406f1b657a40258ce995db0448041bb": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "GTX 1650 Ti class",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
         "git:f2f86d229bd87f8bbf197ce9347e23376d26b4d5": {
           "buckets": [
             {
