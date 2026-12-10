@@ -10144,16 +10144,38 @@
                 "run": null,
                 "os": "windows"
               },
-              "gpu": "GTX 1650 / RX 6400 tier",
-              "n": 1,
-              "pcs": 1,
-              "level": "none",
-              "fps": null,
-              "hours": null,
-              "crashes_per_hour": null,
-              "mem": null,
-              "tel": null,
-              "kp": null
+              "gpu": "GTX 1650 class",
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
+              "fps": {
+                "med": 217.4,
+                "iqr": [
+                  108.8,
+                  325.9
+                ],
+                "p1": 6.1,
+                "n": 2
+              },
+              "hours": 0.3,
+              "crashes_per_hour": 3.04,
+              "mem": {
+                "ram_med": 9,
+                "ram_p90": 9.1,
+                "vram_med": 3.2,
+                "vram_p90": 3.5,
+                "vram_limit_share": 0
+              },
+              "tel": {
+                "ttff_med": 4.1,
+                "pcache_hit_med": 0.04,
+                "prefused_share": 0,
+                "devrm_per_hour": 0,
+                "dips_per_hour_med": 28.24
+              },
+              "kp": {
+                "log-commit-memory": 1
+              }
             },
             {
               "cfg": {
