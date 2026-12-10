@@ -171,6 +171,33 @@
         }
       }
     },
+    "bymsec/victory-rx580": {
+      "builds": {
+        "git:533901a4adc77b69e80072069e4e6e82f380f445": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RX 560 class",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "didgori-1121/victory-lite": {
       "builds": {
         "git:277931dd85433ed4da759424cd2bf9f275b99dd7": {
