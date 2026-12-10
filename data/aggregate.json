@@ -3327,6 +3327,33 @@
         }
       }
     },
+    "iceboerg00/larp-amd": {
+      "builds": {
+        "git:6b5c936a56d376f6b3d24225be9cd855eae73b5a": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4070 / 3080 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "imtaneax/victory-rtx3050-4gb": {
       "builds": {
         "git:add7c0919ce33d23a3a712fc48e7756e8da3cc31": {
