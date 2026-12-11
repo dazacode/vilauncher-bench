@@ -1014,6 +1014,29 @@
             }
           ]
         },
+        "git:c4e236a2eb9d1ac99f0378278eea10a7e822c8e8": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RX 7700S class",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
         "git:dd35cab6e9cf743085a9e9ea82806a4a6f2e0303": {
           "buckets": [
             {
