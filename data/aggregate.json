@@ -7859,6 +7859,29 @@
     },
     "rezongithub/victory-lap": {
       "builds": {
+        "git:096e48d8cec2219491f2af3d0e22882b7f9e1621": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4060 Ti / 3070 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
         "git:965173199d7da984c6ec641f97b856789f0aa167": {
           "buckets": [
             {
