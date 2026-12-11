@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "threshold": {
     "early": 2,
     "accounts": 5,
@@ -2255,6 +2255,29 @@
           ]
         },
         "git:1c8a70f16cb8cbb44c335c658528e73402c19bed": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4080 / 5070 Ti tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
+        "git:3575cd33c24dfd97eb20f9dd1fe0e69d635ff9c2": {
           "buckets": [
             {
               "cfg": {
