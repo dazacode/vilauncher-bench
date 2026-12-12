@@ -11342,33 +11342,33 @@
                 "os": "windows"
               },
               "gpu": "RTX 4070 Super / 3090 tier",
-              "n": 3,
-              "pcs": 3,
+              "n": 2,
+              "pcs": 2,
               "level": "early",
               "fps": {
-                "med": 168.1,
+                "med": 292,
                 "iqr": [
-                  98.6,
-                  361.4
+                  160.5,
+                  423.4
                 ],
                 "p1": 0.2,
-                "n": 3
+                "n": 2
               },
-              "hours": 0.7,
-              "crashes_per_hour": 1.42,
+              "hours": 0.4,
+              "crashes_per_hour": 2.57,
               "mem": {
-                "ram_med": 19.7,
+                "ram_med": 19.9,
                 "ram_p90": 22.2,
-                "vram_med": 8.7,
-                "vram_p90": 9.4,
+                "vram_med": 7.3,
+                "vram_p90": 9.1,
                 "vram_limit_share": 0
               },
               "tel": {
-                "ttff_med": 2,
-                "pcache_hit_med": 0.11,
+                "ttff_med": 1.7,
+                "pcache_hit_med": 0.07,
                 "prefused_share": 0,
                 "devrm_per_hour": 0,
-                "dips_per_hour_med": 106.67
+                "dips_per_hour_med": 105.9
               },
               "kp": {
                 "log-commit-memory": 1
@@ -11392,6 +11392,47 @@
               "mem": null,
               "tel": null,
               "kp": null
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": null,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 5070 class",
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
+              "fps": {
+                "med": 95.7,
+                "iqr": [
+                  59.4,
+                  131.9
+                ],
+                "p1": 11,
+                "n": 2
+              },
+              "hours": 0.4,
+              "crashes_per_hour": 0,
+              "mem": {
+                "ram_med": 23.7,
+                "ram_p90": 26.8,
+                "vram_med": 8.7,
+                "vram_p90": 8.7,
+                "vram_limit_share": 0
+              },
+              "tel": {
+                "ttff_med": 9.4,
+                "pcache_hit_med": 0.49,
+                "prefused_share": 0,
+                "devrm_per_hour": 0,
+                "dips_per_hour_med": 127.77
+              },
+              "kp": {
+                "log-commit-memory": 1
+              }
             },
             {
               "cfg": {
