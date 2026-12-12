@@ -8407,6 +8407,29 @@
     },
     "skuza-oss/vodka": {
       "builds": {
+        "git:88d765f726927340520885a15d95ec960cc3e2ce": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 2000 Ada Generation class",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
         "git:8c65543e1b02bdb7c3c84e28a6f285f5685c7121": {
           "buckets": [
             {
