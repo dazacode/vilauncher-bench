@@ -1033,6 +1033,29 @@
             }
           ]
         },
+        "git:35746f06691f80007b0e9f7753aaadeacc196983": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "GTX 1650 / RX 6400 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
         "git:3575cd33c24dfd97eb20f9dd1fe0e69d635ff9c2": {
           "buckets": [
             {
