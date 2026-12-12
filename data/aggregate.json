@@ -146,6 +146,29 @@
   "projects": {
     "androtim/minixs": {
       "builds": {
+        "git:8a58d63b2cd66435ad793b5ccfa008dedda8e1a0": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4080 / 5070 Ti tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
         "git:92e2f33f07bee8cdea04bf3d70dcb55a74034539": {
           "buckets": [
             {
