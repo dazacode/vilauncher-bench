@@ -4218,6 +4218,29 @@
     },
     "iceboerg00/larp-amd": {
       "builds": {
+        "git:5414ec2a3ba31634ff198c4ccf0b940f8197a9ce": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4070 Super / 3090 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
         "git:6b5c936a56d376f6b3d24225be9cd855eae73b5a": {
           "buckets": [
             {
