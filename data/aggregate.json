@@ -9117,16 +9117,24 @@
                 "run": null,
                 "os": "windows"
               },
-              "gpu": "RTX 4060 / 2080 tier",
-              "n": 1,
-              "pcs": 1,
-              "level": "none",
+              "gpu": "RTX 4060 Laptop class",
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
               "fps": null,
-              "hours": null,
-              "crashes_per_hour": null,
-              "mem": null,
+              "hours": 3,
+              "crashes_per_hour": 0.34,
+              "mem": {
+                "ram_med": 14.9,
+                "ram_p90": 17.5,
+                "vram_med": 6.6,
+                "vram_p90": 7.3,
+                "vram_limit_share": 0
+              },
               "tel": null,
-              "kp": null
+              "kp": {
+                "log-device-removed": 0.5
+              }
             },
             {
               "cfg": {
