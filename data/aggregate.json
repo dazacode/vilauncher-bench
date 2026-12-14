@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "threshold": {
     "early": 2,
     "accounts": 5,
@@ -4402,6 +4402,29 @@
     },
     "iceboerg00/larp-amd": {
       "builds": {
+        "git:3b762b79156dc5cef91aef785ef18b902bef998b": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4060 / 2080 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
         "git:5414ec2a3ba31634ff198c4ccf0b940f8197a9ce": {
           "buckets": [
             {
