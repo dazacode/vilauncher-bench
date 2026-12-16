@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "threshold": {
     "early": 2,
     "accounts": 5,
@@ -9362,6 +9362,25 @@
         },
         "git:926b76cb0a931daeb6f8bf04cd99907f4ff2f1cf": {
           "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "GTX 1650 / RX 6400 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            },
             {
               "cfg": {
                 "rt": false,
