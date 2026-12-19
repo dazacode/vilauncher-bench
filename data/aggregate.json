@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "threshold": {
     "early": 2,
     "accounts": 5,
@@ -5820,6 +5820,25 @@
                 "os": "windows"
               },
               "gpu": "unknown class",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": null,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "AMD Radeon Graphics class",
               "n": 1,
               "pcs": 1,
               "level": "none",
