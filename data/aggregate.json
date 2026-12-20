@@ -10076,6 +10076,29 @@
               }
             }
           ]
+        },
+        "zip:e12bd35aa927ef22825e6ae130b85f83de66baf06bf6e869c755f0d3662de040": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 2060 / 3060 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
         }
       }
     },
