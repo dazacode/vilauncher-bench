@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "threshold": {
     "early": 2,
     "accounts": 5,
@@ -12723,6 +12723,47 @@
                 "run": null,
                 "os": "windows"
               },
+              "gpu": "RTX 3070 Ti class",
+              "n": 2,
+              "pcs": 2,
+              "level": "early",
+              "fps": {
+                "med": 319.7,
+                "iqr": [
+                  160,
+                  479.3
+                ],
+                "p1": 0.1,
+                "n": 2
+              },
+              "hours": 0.3,
+              "crashes_per_hour": 3.54,
+              "mem": {
+                "ram_med": 18,
+                "ram_p90": 19.4,
+                "vram_med": 6.1,
+                "vram_p90": 6.6,
+                "vram_limit_share": 0
+              },
+              "tel": {
+                "ttff_med": 5.2,
+                "pcache_hit_med": 0.22,
+                "prefused_share": 0,
+                "devrm_per_hour": 0,
+                "dips_per_hour_med": 77.03
+              },
+              "kp": {
+                "log-commit-memory": 1
+              }
+            },
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": null,
+                "run": null,
+                "os": "windows"
+              },
               "gpu": "RTX 3070 class",
               "n": 2,
               "pcs": 2,
@@ -12834,25 +12875,6 @@
               "kp": {
                 "log-commit-memory": 1
               }
-            },
-            {
-              "cfg": {
-                "rt": false,
-                "up": null,
-                "fg": null,
-                "run": null,
-                "os": "windows"
-              },
-              "gpu": "RTX 4070 / 3080 tier",
-              "n": 1,
-              "pcs": 1,
-              "level": "none",
-              "fps": null,
-              "hours": null,
-              "crashes_per_hour": null,
-              "mem": null,
-              "tel": null,
-              "kp": null
             },
             {
               "cfg": {
