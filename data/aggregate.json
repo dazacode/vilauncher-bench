@@ -4515,6 +4515,33 @@
         }
       }
     },
+    "h:ff4c277fcaddb31a": {
+      "builds": {
+        "zip:60873d14f6bdaefe0076f7394a137031f26bc280c8eb98a324989de26e486539": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "Arc 140V class",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "h:fff31779ff3cc48b": {
       "builds": {
         "zip:e943e5e3ad6736a21994301139a0599144e4fff7da8ec475a203f0cbd75bf4df": {
