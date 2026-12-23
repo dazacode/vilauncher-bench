@@ -8385,6 +8385,29 @@
             }
           ]
         },
+        "git:8da9148204e9d12c585efa9ac2b7cc1ab08c7682": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RX 580 class",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
         "git:9b4d718992a343ef680d462203f3038fcef90c79": {
           "buckets": [
             {
