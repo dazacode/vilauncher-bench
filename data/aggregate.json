@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "threshold": {
     "early": 2,
     "accounts": 5,
@@ -8726,6 +8726,33 @@
           ]
         },
         "git:ca686ed0affd81fb5931cc2ebbe18fcb4f058487": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4070 Super / 3090 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
+    "recompdev/tequila": {
+      "builds": {
+        "git:d2f9bf172deff73406e930fba11d8da88bc473bd": {
           "buckets": [
             {
               "cfg": {
