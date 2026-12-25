@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "threshold": {
     "early": 2,
     "accounts": 5,
@@ -3883,6 +3883,33 @@
                 "os": "windows"
               },
               "gpu": "RTX 4080 / 5070 Ti tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
+    "h:b55b151f7d414899": {
+      "builds": {
+        "git:82a3657af3d76bd4daaa305663344a59ff32d8b5": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "Intel Graphics class",
               "n": 1,
               "pcs": 1,
               "level": "none",
