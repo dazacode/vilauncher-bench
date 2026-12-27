@@ -7418,6 +7418,33 @@
         }
       }
     },
+    "lewisdoesstuff/qfv": {
+      "builds": {
+        "git:72f5484969f27368f367fdb7564ebb40e36271f6": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RX 580 2048SP class",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "loopersalty/anyxboxx": {
       "builds": {
         "git:66b92fbe48c82ecbb334eba19c872f0c538ff1fb": {
