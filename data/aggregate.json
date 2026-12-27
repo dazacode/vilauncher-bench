@@ -7520,6 +7520,29 @@
     },
     "mahanytt/victory-ma": {
       "builds": {
+        "git:28a863b8382c60a4b85e5a31c2ed77e94c5158d0": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4070 Super / 3090 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
         "git:5c653b474dc2c3776f8fbc2d5cdaceb1792010b7": {
           "buckets": [
             {
