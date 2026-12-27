@@ -9658,6 +9658,33 @@
         }
       }
     },
+    "shadder6/shadder": {
+      "builds": {
+        "git:e138276cfdd5c07e180d91d4556ef5abef6020ec": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4070 Super / 3090 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "skuza-oss/vodka": {
       "builds": {
         "git:0585b4086b34ce767e0e2e16274ddab240ceba9a": {
