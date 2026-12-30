@@ -5060,6 +5060,33 @@
         }
       }
     },
+    "kaix777/kaixabank": {
+      "builds": {
+        "git:aa55a4e59103431ae4f1941c97a60f5ca4375977": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 4060 Ti / 3070 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        }
+      }
+    },
     "keel62155/victoryunified": {
       "builds": {
         "git:bfeb4aa9119c8a89c6fd68bf9de322191056c830": {
