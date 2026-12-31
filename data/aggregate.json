@@ -7781,6 +7781,29 @@
               "kp": null
             }
           ]
+        },
+        "zip:698bcd98525ec0a1b487a03db4d53fba7f4b5e2e290608aa2488052570030e43": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "GTX 1660 Super / RTX 3050 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
         }
       }
     },
