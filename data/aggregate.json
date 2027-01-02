@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "generated": "2026-12-31",
+  "generated": "2027-01-02",
   "threshold": {
     "early": 2,
     "accounts": 5,
@@ -7808,6 +7808,29 @@
                 "os": "windows"
               },
               "gpu": "RTX 4060 Ti / 3070 tier",
+              "n": 1,
+              "pcs": 1,
+              "level": "none",
+              "fps": null,
+              "hours": null,
+              "crashes_per_hour": null,
+              "mem": null,
+              "tel": null,
+              "kp": null
+            }
+          ]
+        },
+        "git:bf245da15e86c6826dc74514d3bbd82bb8f4dac0": {
+          "buckets": [
+            {
+              "cfg": {
+                "rt": false,
+                "up": null,
+                "fg": false,
+                "run": null,
+                "os": "windows"
+              },
+              "gpu": "RTX 2060 / 3060 tier",
               "n": 1,
               "pcs": 1,
               "level": "none",
